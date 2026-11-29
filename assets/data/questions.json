@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataVersion": "2026-11-04-set03-set04-set05-source-verified-v2",
+  "dataVersion": "2026-11-29-set06-set07-added-source-verified-v1",
   "sourceScope": "[{\"setId\":\"SET01\",\"questionFile\":\"1.1 BỘ ĐỀ SỐ 01.pdf\",\"answerFile\":\"1.2 Đáp án bộ đề số 01.DOCX\"},{\"setId\":\"SET02\",\"questionFile\":\"2.1 BỘ ĐỀ SỐ 02.pdf\",\"answerFile\":\"2.2 Đáp án đề số 02.docx\"},{\"setId\":\"SET03\",\"questionFile\":\"3.1 Bộ đề số 03.docx\",\"answerFile\":\"3.2 Đáp án đề số 03(1).docx\"},{\"setId\":\"SET04\",\"questionFile\":\"4.2 Bộ đề số 04.docx\",\"answerFile\":\"4.2 Đáp án đề số 04(1).DOCX\"},{\"setId\":\"SET05\",\"questionFile\":\"5.1 Bộ đề số 05.docx\",\"answerFile\":\"5.2. Đáp án đề số 05(1).docx\"}]",
   "questions": [
     {
@@ -10281,6 +10281,4022 @@
       "sourceAnswerFile": "5.2. Đáp án đề số 05(1).docx",
       "verificationStatus": "verified",
       "verificationNotes": "Đối chiếu theo số câu trong file đáp án nguồn; đáp án khớp một phương án đã trích xuất từ file đề.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q001",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 1,
+      "question": "Tổ chức, cá nhân muốn hoạt động kinh doanh bảo hiểm tại Việt Nam phải tuân thủ nguyên tắc sau:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phải được Bộ Tài chính cấp Giấy phép thành lập và hoạt động"
+        },
+        {
+          "key": "B",
+          "text": "Đáp ứng các điều kiện về cung cấp dịch vụ bảo hiểm qua biên giới theo quy định"
+        },
+        {
+          "key": "C",
+          "text": "A hoặc B"
+        },
+        {
+          "key": "D",
+          "text": "A và B sai"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. A hoặc B",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q002",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 2,
+      "question": "Theo quy định của Pháp luật, đối tượng nào dưới đây không được thực hiện các hoạt động kinh doanh tại Việt Nam:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Văn phòng đại diện của doanh nghiệp bảo hiểm nước ngoài tại Việt Nam"
+        },
+        {
+          "key": "B",
+          "text": "Văn phòng đại diện của doanh nghiệp môi giới bảo hiểm nước ngoài tại Việt Nam"
+        },
+        {
+          "key": "C",
+          "text": "Cả A, B"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Cả A, B",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q003",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 3,
+      "question": "Đối với bảo hiểm sức khỏe với quyền lợi bảo hiểm tai nạn, doanh nghiệp bảo hiểm không chi trả bảo hiểm cho trường hợp nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người được bảo hiểm cố ý gây tai nạn."
+        },
+        {
+          "key": "B",
+          "text": "Người được bảo hiểm bị ảnh hưởng trực tiếp do sử dụng rượu bia, ma túy và các chất kích thích tương tự."
+        },
+        {
+          "key": "C",
+          "text": "Người được bảo hiểm điều khiển phương tiện tham gia giao thông vượt quá tốc độ quy định."
+        },
+        {
+          "key": "D",
+          "text": "Người được bảo hiểm tham gia chống các hành động phạm pháp."
+        },
+        {
+          "key": "E",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "E",
+      "answerSourceText": "Đáp án đúng: E. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q004",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 4,
+      "question": "Khi tham gia bảo hiểm sức khỏe với quyền lợi bảo hiểm tai nạn, người được bảo hiểm không may bị tai nạn khi tham gia vào các cuộc thi đấu có tính chất chuyên nghiệp như đua ngựa, đua xe (Hợp đồng bảo hiểm không có điều khoản sửa đổi bổ sung về bảo hiểm rủi ro tai nạn khi tham gia vào các cuộc thi đấu có tính chất chuyên nghiệp). Phương án giải quyết quyền lợi bảo hiểm nào sau đây đúng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số tiền bảo hiểm theo tỷ lệ thương tật do tai nạn."
+        },
+        {
+          "key": "B",
+          "text": "Chi phí y tế điều trị tai nạn."
+        },
+        {
+          "key": "C",
+          "text": "Không thuộc phạm vi trách nhiệm bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "A, B đúng."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Không thuộc phạm vi trách nhiệm bảo hiểm.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q005",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 5,
+      "question": "Khi tham gia bảo hiểm sức khỏe với quyền lợi bảo hiểm thương tật toàn bộ vĩnh viễn do tai nạn, trường hợp người được bảo hiểm bị mù hoàn toàn hai mắt do tai nạn, doanh nghiệp bảo hiểm sẽ chi trả số tiền bảo hiểm nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "200% số tiền bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "100% số tiền bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "50% số tiền bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "20% số tiền bảo hiểm."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. 100% số tiền bảo hiểm.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q006",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 6,
+      "question": "Chọn phương án đúng nhất về đặc trưng pháp lý của hợp đồng bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hợp đồng bảo hiểm là hợp đồng song vụ, theo đó mỗi bên trong hợp đồng đều có nghĩa vụ đối với nhau."
+        },
+        {
+          "key": "B",
+          "text": "Hợp đồng bảo hiểm là hợp đồng theo mẫu do doanh nghiệp bảo hiểm đưa ra."
+        },
+        {
+          "key": "C",
+          "text": "Hợp đồng bảo hiểm là sự thoả thuận giữa bên mua bảo hiểm và doanh nghiệp bảo hiểm, theo đó bên mua bảo hiểm phải đóng phí bảo hiểm, doanh nghiệp bảo hiểm phải bồi thường, trả tiền bảo hiểm theo thỏa thuận trong hợp đồng."
+        },
+        {
+          "key": "D",
+          "text": "A, C đúng."
+        },
+        {
+          "key": "E",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "E",
+      "answerSourceText": "Đáp án đúng: E. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q007",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 7,
+      "question": "\"Đơn bảo hiểm EAR của nhà tái bảo hiểm Munich Re có bảo hiểm cho quá trình chạy thử của máy móc, thiết bị cũ không?\"",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có"
+        },
+        {
+          "key": "B",
+          "text": "Không"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Có",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q008",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 8,
+      "question": "Theo Luật Kinh doanh bảo hiểm, chọn phương án đúng nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp bảo hiểm được quyết định mức chi trả hoa hồng đại lý bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp bảo hiểm được quyết định mức chi trả hoa hồng đại lý bảo hiểm, thưởng, hỗ trợ đại lý bảo hiểm và quyền lợi khác trong hợp đồng đại lý bảo hiểm không vượt quá mức tối đa theo quy định của Bộ trưởng Bộ Tài chính"
+        },
+        {
+          "key": "C",
+          "text": "Doanh nghiệp bảo hiểm được quyết định mức chi trả thưởng, hỗ trợ đại lý bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Doanh nghiệp bảo hiểm được quyết định mức chi trả quyền lợi khác trong hợp đồng đại lý bảo hiểm thưởng, hỗ trợ đại lý bảo hiểm và quyền lợi khác trong hợp đồng đại lý bảo hiểm không vượt quá mức tối đa theo quy định của Bộ trưởng Bộ Tài chính"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Doanh nghiệp bảo hiểm được quyết định mức chi trả hoa hồng đại lý bảo hiểm,",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q009",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 9,
+      "question": "Theo Luật Kinh doanh bảo hiểm, cá nhân đã được cấp chứng chỉ đại lý bảo hiểm nhưng không hoạt động đại lý bảo hiểm trong thời hạn 03 năm liên tục, nếu muốn tiếp tục hoạt động đại lý bảo hiểm thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không phải thực hiện thi lấy chứng chỉ đại lý bảo hiểm mới"
+        },
+        {
+          "key": "B",
+          "text": "Phải thực hiện thi lấy chứng chỉ đại lý bảo hiểm mới"
+        },
+        {
+          "key": "C",
+          "text": "Không phải thực hiện thi lấy chứng chỉ đại lý bảo hiểm mới, tuy nhiên phải được doanh nghiệp bảo hiểm đào tạo lại kiến thức về bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Không phải thực hiện thi lấy chứng chỉ đại lý bảo hiểm mới, tuy nhiên chỉ được bán một số sản phẩm bảo hiểm nhất định theo quy định của doanh nghiệp bảo hiểm"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Phải thực hiện thi lấy chứng chỉ đại lý bảo hiểm mới",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q010",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 10,
+      "question": "Theo Luật Kinh doanh bảo hiểm, các loại hình bảo hiểm được chia thành:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo hiểm con người, bảo hiểm tài sản, bảo hiểm trách nhiệm dân sự."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm nhân thọ, bảo hiểm phi nhân thọ, bảo hiểm sức khỏe."
+        },
+        {
+          "key": "C",
+          "text": "Bảo hiểm ngắn hạn, bảo hiểm dài hạn."
+        },
+        {
+          "key": "D",
+          "text": "Bảo hiểm cá nhân, bảo hiểm nhóm."
+        },
+        {
+          "key": "E",
+          "text": "Hợp đồng bảo hiểm chính; Hợp đồng bảo hiểm bổ trợ."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Bảo hiểm nhân thọ, bảo hiểm phi nhân thọ, bảo hiểm sức khỏe.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q011",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 11,
+      "question": "Theo Luật Kinh doanh bảo hiểm, chọn phương án đúng điền vào chỗ ________ của câu sau: \"Tổng số tiền bồi thường của các hợp đồng bảo hiểm __________ giá trị thiệt hại thực tế của tài sản\".",
+      "options": [
+        {
+          "key": "A",
+          "text": "Luôn đúng bằng"
+        },
+        {
+          "key": "B",
+          "text": "Luôn ít hơn"
+        },
+        {
+          "key": "C",
+          "text": "Không vượt quá"
+        },
+        {
+          "key": "D",
+          "text": "Có thể vượt quá"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Không vượt quá",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q012",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 12,
+      "question": "Theo Luật Kinh doanh bảo hiểm, chọn phương án đúng nhất về “Nguyên tắc bồi thường”:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số tiền bồi thường mà người được bảo hiểm nhận được không vượt quá thiệt hại thực tế trong sự kiện bảo hiểm, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Số tiền bồi thường mà người được bảo hiểm nhận được có thể lớn hơn thiệt hại thực tế trong sự kiện bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Số tiền bồi thường mà người được bảo hiểm nhận được tùy thuộc vào thỏa thuận giữa doanh nghiệp bảo hiểm và người được bảo hiểm trong hợp đồng bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "B, C đúng. thực tế trong sự kiện bảo hiểm, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Số tiền bồi thường mà người được bảo hiểm nhận được không vượt quá thiệt hại",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q013",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 13,
+      "question": "Theo Luật Kinh doanh bảo hiểm, đáp án nào dưới đây đúng nhất khi điền vào chỗ ____ trong câu sau: \"Sự kiện bảo hiểm là ____ do các bên thỏa thuận hoặc pháp luật quy định mà khi sự kiện đó xảy ra thì doanh nghiệp bảo hiểm phải bồi thường, trả tiền bảo hiểm theo thỏa thuận trong hợp đồng bảo hiểm.\"",
+      "options": [
+        {
+          "key": "A",
+          "text": "Sự kiện"
+        },
+        {
+          "key": "B",
+          "text": "Sự kiện khách quan"
+        },
+        {
+          "key": "C",
+          "text": "Sự kiện chủ quan"
+        },
+        {
+          "key": "D",
+          "text": "Sự kiện khách quan hoặc chủ quan"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Sự kiện khách quan",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q014",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 14,
+      "question": "Theo Luật Kinh doanh bảo hiểm, đối với bảo hiểm tài sản, đáp án nào đúng khi điền vào chỗ ___ dưới đây: \"________là số tiền mà bên mua bảo hiểm và doanh nghiệp bảo hiểm thỏa thuận trong hợp đồng bảo hiểm để bảo hiểm cho tài sản và thiệt hại trên cơ sở yêu cầu của bên mua bảo hiểm\".",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phí bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Số tiền bồi thường"
+        },
+        {
+          "key": "C",
+          "text": "Số tiền bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Giá trị bảo hiểm"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Số tiền bảo hiểm",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q015",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 15,
+      "question": "Theo Luật Kinh doanh bảo hiểm, đối với bảo hiểm trách nhiệm, chọn đáp án đúng để điền vào chỗ____: \"Doanh nghiệp bảo hiểm, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài _______ thay mặt người được bảo hiểm để thương lượng với người thứ ba về mức độ bồi thường thiệt hại, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm\".",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không được"
+        },
+        {
+          "key": "B",
+          "text": "Có quyền"
+        },
+        {
+          "key": "C",
+          "text": "Bắt buộc phải"
+        },
+        {
+          "key": "D",
+          "text": "A, B, C sai"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Có quyền",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q016",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 16,
+      "question": "Theo Luật Kinh doanh bảo hiểm, phát biểu nào sau đây đúng nhất về \"Nguyên tắc thế quyền\" trong bảo hiểm tài sản:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người được bảo hiểm có trách nhiệm chuyển giao cho doanh nghiệp bảo hiểm quyền yêu cầu người thứ ba có hành vi gây thiệt hại chịu trách nhiệm bồi hoàn trong phạm vi số tiền bồi thường bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Người được bảo hiểm có trách nhiệm chuyển giao cho doanh nghiệp bảo hiểm quyền yêu cầu người thứ ba có hành vi gây thiệt hại chịu trách nhiệm bồi hoàn."
+        },
+        {
+          "key": "C",
+          "text": "Người được bảo hiểm có trách nhiệm chuyển giao cho doanh nghiệp bảo hiểm quyền yêu cầu người thứ ba bồi hoàn trong phạm vi số tiền bồi thường bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "Người được bảo hiểm có trách nhiệm chuyển giao cho doanh nghiệp bảo hiểm quyền yêu cầu người thứ ba bồi hoàn. quyền yêu cầu người thứ ba có hành vi gây thiệt hại chịu trách nhiệm bồi hoàn trong phạm vi số tiền bồi thường bảo hiểm."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Người được bảo hiểm có trách nhiệm chuyển giao cho doanh nghiệp bảo hiểm",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q017",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 17,
+      "question": "Theo Luật Kinh doanh bảo hiểm, phát biểu nào sau đây là đúng về bảo hiểm bắt buộc:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp bảo hiểm được phép triển khai bảo hiểm bắt buộc không được từ chối bán khi tổ chức, cá nhân đáp ứng đủ điều kiện mua bảo hiểm bắt buộc theo quy định của pháp luật."
+        },
+        {
+          "key": "B",
+          "text": "Tổ chức, cá nhân thuộc đối tượng tham gia bảo hiểm bắt buộc có nghĩa vụ mua bảo hiểm bắt buộc và được lựa chọn tham gia bảo hiểm bắt buộc tại doanh nghiệp bảo hiểm được phép triển khai."
+        },
+        {
+          "key": "C",
+          "text": "A, B đúng"
+        },
+        {
+          "key": "D",
+          "text": "A, B sai"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. A, B đúng",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q018",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 18,
+      "question": "Theo Luật Kinh doanh bảo hiểm, trong trường hợp đại lý bảo hiểm vi phạm hợp đồng đại lý bảo hiểm, gây thiệt hại đến quyền, lợi ích hợp pháp của người được bảo hiểm thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp bảo hiểm vẫn phải chịu trách nhiệm thực hiện các nghĩa vụ theo thỏa thuận trong hợp đồng bảo hiểm do đại lý bảo hiểm thu xếp giao kết"
+        },
+        {
+          "key": "B",
+          "text": "Hợp đồng đại lý bảo hiểm tự động chấm dứt"
+        },
+        {
+          "key": "C",
+          "text": "Đại lý bảo hiểm phải bồi hoàn cho doanh nghiệp bảo hiểm các khoản tiền mà doanh nghiệp bảo hiểm đã bồi thường cho người được bảo hiểm, bên mua bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "A, C đúng"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, C đúng",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q019",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 19,
+      "question": "Theo Luật Kinh doanh bảo hiểm, việc chuyển giao danh mục hợp đồng bảo hiểm phải kèm theo việc chuyển giao các đối tượng nào dưới đây của toàn bộ danh mục hợp đồng bảo hiểm được chuyển giao:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tài sản tương ứng với dự phòng nghiệp vụ."
+        },
+        {
+          "key": "B",
+          "text": "Quỹ dự trữ bắt buộc"
+        },
+        {
+          "key": "C",
+          "text": "A, B đúng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Tài sản tương ứng với dự phòng nghiệp vụ.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q020",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 20,
+      "question": "Chi phí dọn dẹp hiện trường là một trong các hạng mục có thể được bảo hiểm theo Đơn bảo hiểm mọi rủi ro xây dựng/lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re. Chi phí này được hiểu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí dọn dẹp ban đầu để lấy mặt bằng xây dựng/lắp đặt."
+        },
+        {
+          "key": "B",
+          "text": "Chi phí dọn dẹp công trình sau khi thi công xong để đưa vào sử dụng."
+        },
+        {
+          "key": "C",
+          "text": "Chi phí phát sinh do di chuyển, dọn dẹp các chất phế thải xây dựng, đất đá do sự cố thuộc trách nhiệm bảo hiểm gây ra...nhằm làm sạch để tiếp tục thi công"
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng. thuộc trách nhiệm bảo hiểm gây ra...nhằm làm sạch để tiếp tục thi công"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Chi phí phát sinh do di chuyển, dọn dẹp các chất phế thải xây dựng, đất đá do sự cố",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q021",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 21,
+      "question": "Máy móc, thiết bị chủ thầu được bảo hiểm theo đơn bảo hiểm mọi rủi ro xây dựng (CAR) của nhà tái bảo hiểm Munich Re. Phương án nào sau đây là đúng nhất về tổn thất được bảo hiểm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổn thất xảy ra khi vận chuyển máy móc thiết bị chủ thầu trên công lộ."
+        },
+        {
+          "key": "B",
+          "text": "Tổn thất đối với máy móc, thiết bị chủ thầu trên tất cả các công trình."
+        },
+        {
+          "key": "C",
+          "text": "Tổn thất khi máy móc thiết bị chủ thầu đã được di chuyển ra khỏi công trường để tập kết vào kho bãi của chủ thầu."
+        },
+        {
+          "key": "D",
+          "text": "Tổn thất do máy móc, thiết bị được bảo hiểm đang thi công trên công trường gây ra cho bên thứ ba. cho bên thứ ba."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Tổn thất do máy móc, thiết bị được bảo hiểm đang thi công trên công trường gây ra",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q022",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 22,
+      "question": "Phát biểu sau là đúng hay sai: \"Đơn bảo hiểm mọi rủi ro lắp đặt (EAR) của nhà tái bảo hiểm Munich Re, tổn thất gián tiếp có nguyên nhân do khuyết tật đúc, tay nghề kém nhưng không phải lỗi trong khi lắp đặt thuộc trách nhiệm bảo hiểm\"",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng."
+        },
+        {
+          "key": "B",
+          "text": "Sai."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Sai.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q023",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 23,
+      "question": "Theo đơn bảo hiểm mọi rủi ro xây dựng CAR của nhà tái bảo hiểm Munich Re, trường hợp nhà̀ thầu đã bàn giao cho chủ đầu tư các hạng mục A, B, C và đang tiếp tục thi công hạng mục D. Trong quá trình thi công, do lỗi thiết kế, hạng mục D bị tổn thất gây ra tổn thất cho cả hạng mục A, B, C làm hạng mục A, B, C, D bị tổn thất. Hạng mục nào sau đây thuộc trách nhiệm bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hạng mục D"
+        },
+        {
+          "key": "B",
+          "text": "Hạng mục A, B"
+        },
+        {
+          "key": "C",
+          "text": "Hạng mục A, B, C"
+        },
+        {
+          "key": "D",
+          "text": "Không có hạng mục nào"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Không có hạng mục nào",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q024",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 24,
+      "question": "Theo đơn bảo hiểm mọi rủi ro xây dựng, lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re, tài sản trên và xung quanh khu vực công trường thuộc quyền sở hữu, quản lý, chăm sóc của người được bảo hiểm có thể được bảo hiểm theo phần nào trong đơn?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Phần I- Phần tổn thất vật chất"
+        },
+        {
+          "key": "B",
+          "text": "Phần II- Trách nhiệm đối với bên thứ ba"
+        },
+        {
+          "key": "C",
+          "text": "A, B đúng"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Phần I- Phần tổn thất vật chất",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q025",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 25,
+      "question": "Theo đơn bảo hiểm mọi rủi ro xây dựng (CAR) của nhà tái bảo hiểm Munich Re, thời hạn bảo hiểm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Từ khi bắt đầu công việc xây dựng tại công trường và kết thúc đối với bất cứ phần công việc được bảo hiểm nào khi nó được bàn giao cho chủ đầu tư hoặc được đưa vào sử dụng."
+        },
+        {
+          "key": "B",
+          "text": "Sau khi các hạng mục được nêu trong HĐBH được dỡ xuống công trường và kết thúc đối với bất cứ phần công việc được bảo hiểm nào khi nó được bàn giao cho chủ đầu tư hoặc được đưa vào sử dụng"
+        },
+        {
+          "key": "C",
+          "text": "Ngày kết thúc thời hạn bảo hiểm không muộn hơn ngày quy định trong hợp đồng bảo hiểm (trừ khi được gia hạn tiếp nếu doanh nghiệp bảo hiểm đồng ý trước bằng văn bản)"
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q026",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 26,
+      "question": "Chọn phương án sai về đối tượng bảo hiểm của hợp đồng bảo hiểm thiệt hại:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bất kỳ lợi ích kinh tế mà người được bảo hiểm phải gánh chịu khi xảy ra tổn thất."
+        },
+        {
+          "key": "B",
+          "text": "Nghĩa vụ thực hiện hợp đồng mà người được bảo hiểm phải gánh chịu khi xảy ra tổn thất."
+        },
+        {
+          "key": "C",
+          "text": "Nghĩa vụ theo pháp luật mà người được bảo hiểm phải gánh chịu khi xảy ra tổn thất."
+        },
+        {
+          "key": "D",
+          "text": "Trách nhiệm dân sự mà người được bảo hiểm phải gánh chịu khi xảy ra tổn thất."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Trách nhiệm dân sự mà người được bảo hiểm phải gánh chịu khi xảy ra tổn thất.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q027",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 27,
+      "question": "Chọn phương án sai về phạm vi bảo hiểm của quy tắc bảo hiểm đổ vỡ máy móc “Sự cố hư hỏng máy móc (Machinery Breakdown)”:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiệt hại do nổ vật lý."
+        },
+        {
+          "key": "B",
+          "text": "Thiệt hại do nổ hóa học."
+        },
+        {
+          "key": "C",
+          "text": "Thiệt hại do tác động của lực ly tâm."
+        },
+        {
+          "key": "D",
+          "text": "Thiệt hại do hỏng hóc, trục trặc về cơ điện."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Thiệt hại do nổ hóa học.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q028",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 28,
+      "question": "Giá trị thực tế của các công trình kiến trúc và máy móc, thiết bị để tham gia bảo hiểm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị theo sổ sách kế toán."
+        },
+        {
+          "key": "B",
+          "text": "Giá trị nếu được thay thế mới hay mua mới ban đầu trừ đi phần giảm giá trị do hao mòn, xuống cấp theo thời gian và mức độ sử dụng, khai thác."
+        },
+        {
+          "key": "C",
+          "text": "Giá trị nếu được thay thế mới hay mua mới ở hiện tại trừ đi phần giảm giá trị do hao mòn, xuống cấp theo thời gian và mức độ sử dụng, khai thác."
+        },
+        {
+          "key": "D",
+          "text": "A, C đúng."
+        },
+        {
+          "key": "E",
+          "text": "A, B, C đúng. mòn, xuống cấp theo thời gian và mức độ sử dụng, khai thác."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Giá trị nếu được thay thế mới hay mua mới ở hiện tại trừ đi phần giảm giá trị do hao",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q029",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 29,
+      "question": "Khi bảo hiểm tài sản trên giá trị, nếu xảy ra sự kiện bảo hiểm thì doanh nghiệp bảo hiểm tính toán bồi thường theo:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá trị sổ sách."
+        },
+        {
+          "key": "B",
+          "text": "Giá trị nguyên giá của tài sản sau khi trừ khấu hao."
+        },
+        {
+          "key": "C",
+          "text": "Số tiền bảo hiểm của tài sản đó ghi trên giấy chứng nhận bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "Giá thị trường của tài sản được bảo hiểm tại thời điểm xảy ra thiệt hại."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Giá thị trường của tài sản được bảo hiểm tại thời điểm xảy ra thiệt hại.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q030",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 30,
+      "question": "Theo đơn bảo hiểm trách nhiệm dân sự của chủ xe cơ giới đối với hàng hóa trên xe (không kèm điều khoản sửa đổi bổ sung), trường hợp hàng hóa bị tổn thất trong quá trình xếp dỡ hàng, doanh nghiệp bảo hiểm có bồi thường cho người được bảo hiểm không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có"
+        },
+        {
+          "key": "B",
+          "text": "Không."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Không.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q031",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 31,
+      "question": "Tài sản nào sau đây được bảo hiểm theo đơn bảo hiểm “Mọi rủi ro tài sản” của Hiệp hội bảo hiểm Vương quốc Anh (ABI):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hệ thống thoát nước của bể bơi."
+        },
+        {
+          "key": "B",
+          "text": "Giếng."
+        },
+        {
+          "key": "C",
+          "text": "Cây cảnh."
+        },
+        {
+          "key": "D",
+          "text": "Nhà xưởng, máy móc, thiết bị."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Nhà xưởng, máy móc, thiết bị.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q032",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 32,
+      "question": "Theo Quy tắc bảo hiểm ‘Mọi rủi ro tài sản” của Hiệp hội bảo hiểm Vương quốc Anh (ABI), trong trường hợp xảy ra quá tải về điện của một thiết bị dẫn đến hỏa hoạn xảy ra trong phạm vi khu vực được bảo hiểm, chi phí nào sau đây không thuộc trách nhiệm bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí khắc phục thiệt hại của chính các máy móc hoặc thiết bị đó."
+        },
+        {
+          "key": "B",
+          "text": "Chi phi khắc phục thiệt hại đối với các tài sản được bảo hiểm khác do hỏa hoạn gây ra."
+        },
+        {
+          "key": "C",
+          "text": "A, B đúng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Chi phí khắc phục thiệt hại của chính các máy móc hoặc thiết bị đó.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q033",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 33,
+      "question": "Theo quy tắc bảo hiểm “Gián đoạn kinh doanh” của Hiệp hội bảo hiểm Vương quốc Anh (ABI), \"Chi phí hoạt động gia tăng\" trong hạng mục bảo hiểm tổn thất lợi nhuận gộp là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Các chi phí phát sinh thêm được bảo hiểm theo một hạn mức riêng."
+        },
+        {
+          "key": "B",
+          "text": "Các chi phí cần thiết và hợp lý nhằm ngăn ngừa hay hạn chế việc giảm doanh thu mà nếu không có các chi phí này thì sự sụt giảm doanh thu có thể đã xảy ra trong thời hạn bồi thường do hậu quả của thiệt hại."
+        },
+        {
+          "key": "C",
+          "text": "Các chi phí này không vượt quá số tiền được tính toán bằng cách nhân tỷ lệ lợi nhuận gộp với số sụt giảm doanh thu đã ngăn chặn được."
+        },
+        {
+          "key": "D",
+          "text": "A, C đúng."
+        },
+        {
+          "key": "E",
+          "text": "B, C đúng."
+        }
+      ],
+      "correctAnswer": "E",
+      "answerSourceText": "Đáp án đúng: E. B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q034",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 34,
+      "question": "Tiền lương, tiền công để duy trì nhân viên có thể được bảo hiểm trong loại hình bảo hiểm Gián đoạn kinh doanh không:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có."
+        },
+        {
+          "key": "B",
+          "text": "Không."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Có.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q035",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 35,
+      "question": "Tổng số tiền bồi thường hàng hóa khi tham gia bảo hiểm trách nhiệm dân sự của chủ xe cơ giới đối với hàng hóa trên xe và chi phí (chi phí ngăn ngừa tổn thất, chi phí bảo quản, xếp dỡ, lưu kho…) có thể vượt quá mức trách nhiệm bảo hiểm/vụ tổn thất (thuộc phạm vi bảo hiểm). Phát biểu trên là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng"
+        },
+        {
+          "key": "B",
+          "text": "Sai"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Sai",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q036",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 36,
+      "question": "Trong bảo hiểm tài sản, trường hợp áp dụng mức miễn thường không khấu trừ, nếu giá trị tổn thất lớn hơn mức miễn thường thì:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số tiền bồi thường bằng giá trị tổn thất."
+        },
+        {
+          "key": "B",
+          "text": "Số tiền bồi thường bằng giá trị tổn thất trừ đi mức miễn thường."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Số tiền bồi thường bằng giá trị tổn thất.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q037",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 37,
+      "question": "Cả xe A và xe B đều tham gia bảo hiểm tai nạn lái, phụ xe và người ngồi trên xe theo hai hợp đồng bảo hiểm khác nhau tại doanh nghiệp bảo hiểm X. Chủ xe A đã điều khiển xe B gây tai nạn và bị thương tật. Trường hợp này doanh nghiệp bảo hiểm X sẽ trả tiền bảo hiểm cho người được bảo hiểm như thế nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không trả tiền bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Trả tiền theo số tiền bảo hiểm thỏa thuận tại hợp đồng bảo hiểm của xe A."
+        },
+        {
+          "key": "C",
+          "text": "Trả tiền theo số tiền bảo hiểm thỏa thuận tại hợp đồng bảo hiểm của xe B."
+        },
+        {
+          "key": "D",
+          "text": "Trả tiền theo hợp đồng bảo hiểm có số tiền bảo hiểm thỏa thuận lớn nhất."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Trả tiền theo số tiền bảo hiểm thỏa thuận tại hợp đồng bảo hiểm của xe B.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q038",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 38,
+      "question": "Theo đơn bảo hiểm thiệt hại vật chất xe cơ giới, chủ xe tham gia bảo hiểm dưới giá trị. Trường hợp xe bị tổn thất toàn bộ, khoản tiền thu được từ việc thanh lý xác xe có được phân bổ cho doanh nghiệp bảo hiểm và người được bảo hiểm theo tỷ lệ tham gia bảo hiểm dưới giá trị không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có"
+        },
+        {
+          "key": "B",
+          "text": "Không."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Có",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q039",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 39,
+      "question": "Theo đơn bảo hiểm thiệt hại vật chất xe cơ giới, khi xảy ra sự kiện bảo hiểm, doanh nghiệp bảo hiểm bồi thường cho người được bảo hiểm những trường hợp thiệt hại, chi phí nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đâm va, lật đổ, chìm, rơi toàn bộ xe."
+        },
+        {
+          "key": "B",
+          "text": "Mất toàn bộ xe do trộm, cướp."
+        },
+        {
+          "key": "C",
+          "text": "Chi phí cứu hộ và vận chuyển xe bị thiệt hại tới nơi sửa chữa gần nhất."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng."
+        },
+        {
+          "key": "E",
+          "text": "A, B đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q040",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 40,
+      "question": "Theo đơn bảo hiểm trách nhiệm dân sự của chủ xe cơ giới đối với hàng hóa trên xe (không kèm điều khoản sửa đổi bổ sung), trường hợp hàng hóa bị tổn thất trong quá trình xếp dỡ hàng, doanh nghiệp bảo hiểm có bồi thường cho người được bảo hiểm không:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có"
+        },
+        {
+          "key": "B",
+          "text": "Không"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Không",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q041",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 41,
+      "question": "Theo Luật Kinh doanh bảo hiểm, các tổ chức kinh doanh bảo hiểm không bao gồm đối tượng nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hợp tác xã bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Tổ chức cung cấp bảo hiểm vi mô"
+        },
+        {
+          "key": "C",
+          "text": "Doanh nghiệp bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Hợp tác xã bảo hiểm",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q042",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 42,
+      "question": "Chọn phương án đúng nhất: Theo quy định tại Nghị định số 67/2023/NĐ-CP, đối với bảo hiểm bắt buộc trách nhiệm nghề nghiệp tư vấn đầu tư xây dựng, khi có yêu cầu đòi bồi thường của người thứ ba, bên mua bảo hiểm có trách nhiệm phối hợp với doanh nghiệp bảo hiểm giải quyết như thế nào?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lập tức thông báo cho doanh nghiệp bảo hiểm bằng các phương tiện thông tin liên lạc; trong vòng 14 ngày kể từ ngày nhận được yêu cầu bồi thường của người thứ ba phải thông báo bằng văn bản."
+        },
+        {
+          "key": "B",
+          "text": "Thực hiện mọi biện pháp trong phạm vi khả năng để hạn chế tổn thất ở mức thấp nhất."
+        },
+        {
+          "key": "C",
+          "text": "Thực hiện, phối hợp, cho phép doanh nghiệp bảo hiểm thực hiện các hành động và biện pháp cần thiết để bảo vệ quyền lợi; doanh nghiệp bảo hiểm được hưởng quyền thay thế (thế quyền) sau khi bồi thường."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D/ A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q043",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 43,
+      "question": "Theo Luật Kinh doanh bảo hiểm, phát biểu nào sau đây đúng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp có vốn đầu tư nước ngoài, người nước ngoài làm việc tại Việt Nam có nhu cầu bảo hiểm chỉ được lựa chọn tham gia bảo hiểm tại doanh nghiệp bảo hiểm hoạt động tại Việt Nam."
+        },
+        {
+          "key": "B",
+          "text": "Tổ chức, cá nhân tại Việt Nam có nhu cầu tham gia bảo hiểm chỉ được tham gia bảo hiểm tại doanh nghiệp bảo hiểm được cấp giấy phép thành lập và hoạt động tại Việt Nam."
+        },
+        {
+          "key": "C",
+          "text": "Tổ chức, cá nhân tại Việt Nam có nhu cầu tham gia bảo hiểm chỉ được tham gia bảo hiểm tại doanh nghiệp bảo hiểm được cấp giấy phép thành lập và hoạt động tại Việt Nam (trừ trường hợp sử dụng dịch vụ bảo hiểm qua biên giới)."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C sai. hiểm tại doanh nghiệp bảo hiểm được cấp giấy phép thành lập và hoạt động tại Việt Nam (trừ trường hợp sử dụng dịch vụ bảo hiểm qua biên giới)."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Tổ chức, cá nhân tại Việt Nam có nhu cầu tham gia bảo hiểm chỉ được tham gia bảo",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q044",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 44,
+      "question": "Theo Luật Kinh doanh bảo hiểm, tổ chức, cá nhân tại Việt Nam có nhu cầu tham gia bảo hiểm (trừ trường hợp sử dụng dịch vụ bảo hiểm qua biên giới theo điều ước Quốc tế mà nước CHXHCN Việt Nam là thành viên) thì phương án nào sau đây đúng nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Được tham gia bảo hiểm tại doanh nghiệp bảo hiểm được cấp giấy phép thành lập và hoạt động tại Việt Nam."
+        },
+        {
+          "key": "B",
+          "text": "Được tham gia bảo hiểm tại chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài được cấp giấy phép thành lập và hoạt động tại Việt Nam."
+        },
+        {
+          "key": "C",
+          "text": "Được tham gia bảo hiểm tại tổ chức tương hỗ cung cấp bảo hiểm vi mô được cấp giấy phép thành lập và hoạt động tại Việt Nam"
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q045",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 45,
+      "question": "Theo Luật Kinh doanh bảo hiểm, bảo hiểm bắt buộc là sản phẩm bảo hiểm do Chính phủ quy định về:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Điều kiện bảo hiểm, số tiền bảo hiểm tối thiểu."
+        },
+        {
+          "key": "B",
+          "text": "Điều kiện bảo hiểm, phí bảo hiểm tối thiểu."
+        },
+        {
+          "key": "C",
+          "text": "Phí bảo hiểm, số tiền bảo hiểm tối thiểu."
+        },
+        {
+          "key": "D",
+          "text": "Điều kiện bảo hiểm, mức phí bảo hiểm, số tiền bảo hiểm tối thiểu."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Điều kiện bảo hiểm, mức phí bảo hiểm, số tiền bảo hiểm tối thiểu.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q046",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 46,
+      "question": "Bảo hiểm bắt buộc chỉ áp dụng đối với một số loại nghiệp vụ bảo hiểm nhằm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo vệ lợi ích của người tham gia bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Bảo vệ lợi ích công cộng, môi trường và an toàn xã hội"
+        },
+        {
+          "key": "C",
+          "text": "Bảo vệ lợi ích của doanh nghiệp bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Cả A, B, C"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Bảo vệ lợi ích công cộng, môi trường và an toàn xã hội",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q047",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 47,
+      "question": "Theo Luật Kinh doanh bảo hiểm, chọn phương án đúng nhất về hành vi bị nghiêm cấm trong hoạt động kinh doanh bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cấu kết giữa các doanh nghiệp bảo hiểm hoặc giữa doanh nghiệp bảo hiểm với bên mua bảo hiểm nhằm phân chia thị trường bảo hiểm, khép kín dịch vụ bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Can thiệp trái pháp luật vào việc lựa chọn doanh nghiệp bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Lợi dụng chức vụ, quyền hạn chỉ định, yêu cầu, ép buộc, ngăn cản tổ chức, cá nhân tham gia bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "Đe dọa, cưỡng ép giao kết hợp đồng bảo hiểm."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Đe dọa, cưỡng ép giao kết hợp đồng bảo hiểm.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q048",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 48,
+      "question": "Theo quy định chung về hợp đồng bảo hiểm. Các loại hợp đồng bảo hiểm bao gồm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hợp đồng bảo hiểm nhân thọ; Hợp đồng bảo hiểm phi nhân thọ."
+        },
+        {
+          "key": "B",
+          "text": "Hợp đồng bảo hiểm con người; Hợp đồng bảo hiểm tài sản; Hợp đồng bảo hiểm trách nhiệm dân sự."
+        },
+        {
+          "key": "C",
+          "text": "Hợp đồng bảo hiểm nhân thọ, Hợp đồng bảo hiểm sức khỏe, Hợp đồng bảo hiểm tài sản; Hợp đồng bảo hiểm trách nhiệm dân sự."
+        },
+        {
+          "key": "D",
+          "text": "Hợp đồng bảo hiểm nhân thọ, Hợp đồng bảo hiểm sức khỏe, Hợp đồng bảo hiểm tài sản, Hợp đồng bảo hiểm thiệt hại & Hợp đồng bảo hiểm trách nhiệm. sản, Hợp đồng bảo hiểm thiệt hại & Hợp đồng bảo hiểm trách nhiệm."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Hợp đồng bảo hiểm nhân thọ, Hợp đồng bảo hiểm sức khỏe, Hợp đồng bảo hiểm tài",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q049",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 49,
+      "question": "Theo Luật Kinh doanh bảo hiểm, các loại hợp đồng bảo hiểm bao gồm",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hợp đồng bảo hiểm nhân thọ"
+        },
+        {
+          "key": "B",
+          "text": "Hợp đồng bảo hiểm sức khỏe"
+        },
+        {
+          "key": "C",
+          "text": "Hợp đồng bảo hiểm tài sản; Hợp đồng bảo hiểm thiệt hại; Hợp đồng bảo hiểm trách nhiệm."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B, C đúng",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q050",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 50,
+      "question": "Theo luật KDBH, phát biểu nào dưới đây sai:",
+      "options": [
+        {
+          "key": "A",
+          "text": "HĐBH là sự thỏa thuận giữa bên mua bảo hiểm và doanh nghiệp BH, theo đó BMBH phải đóng phí bảo hiểm, DNBH phải bồi thường, trả tiền bảo hiểm theo thỏa thuận trong hợp đồng."
+        },
+        {
+          "key": "B",
+          "text": "Các loại HĐBH bao gồm: HĐBH nhân thọ, HĐBH sức khỏe, HĐBH tài sản, HĐBH thiệt hại, HĐBH trách nhiệm"
+        },
+        {
+          "key": "C",
+          "text": "Trường hợp HĐBH có điều khoản không rõ ràng dẫn đến có cách hiểu khác nhau thì điều khoản đó được giải thích theo hướng có lợi cho doanh nghiệp bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "Doanh nghiệp BH và BMBH được thỏa thuận giao kết một hoặc kết hợp nhiều loại hợp đồng bảo hiểm. điều khoản đó được giải thích theo hướng có lợi cho doanh nghiệp bảo hiểm."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Trường hợp HĐBH có điều khoản không rõ ràng dẫn đến có cách hiểu khác nhau thì",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q051",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 51,
+      "question": "Theo Luật Kinh doanh bảo hiểm, phát biểu nào sau đây đúng nhất về nguyên tắc trung thực tuyệt đối:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chỉ áp dụng cho doanh nghiệp bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Chỉ áp dụng cho bên mua bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Là nghĩa vụ chung của cả doanh nghiệp bảo hiểm và bên mua bảo hiểm"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Là nghĩa vụ chung của cả doanh nghiệp bảo hiểm và bên mua bảo hiểm",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q052",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 52,
+      "question": "Theo Luật kinh doanh bảo hiểm, chọn phương án đúng nhất về “nguyên tắc bồi thường”",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số tiền bồi thường mà người được bảo hiểm nhận được không vượt quá thiệt hại thực tế trong sự kiện bảo hiểm, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Số tiền bồi thường mà người được bảo hiểm nhận được có thể lớn hơn thiệt hại thực tế trong sự kiện bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Số tiền bồi thường mà người được bảo hiểm nhận được tùy thuộc vào thỏa thuận giữa doanh nghiệp bảo hiểm và người được bảo hiểm trong hợp đồng bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "B, C đúng thực tế trong sự kiện bảo hiểm, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Số tiền bồi thường mà người được bảo hiểm nhận được không vượt quá thiệt hại",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q053",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 53,
+      "question": "Nguyên tắc thế quyền được hiểu thế nào là đúng nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người được bảo hiểm có trách nhiệm chuyển giao cho doanh nghiệp bảo hiểm quyền yêu cầu người thứ ba có hành vi gây thiệt hại chịu trách nhiệm bồi hoàn trong phạm vi số tiền bồi thường bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp bảo hiểm có quyền truy đòi người thứ ba gây thiệt hại trong phạm vi số tiền đã bồi thường cho người được bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "A, B đúng"
+        },
+        {
+          "key": "D",
+          "text": "A, B sai"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. A, B đúng",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q054",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 54,
+      "question": "Nguyên tắc thế quyền được hiểu thế nào là đúng nhất:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người được bảo hiểm có trách nhiệm chuyển giao cho doanh nghiệp bảo hiểm quyền yêu cầu người thứ ba có hành vi gây thiệt hại chịu trách nhiệm bồi hoàn trong phạm vi số tiền bồi thường bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp bảo hiểm đòi bồi hoàn bên thứ ba trong phạm vi số tiền đã bồi thường cho người được bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Nguyên tắc này không áp dụng đối với hợp đồng bảo hiểm nhân thọ và hợp đồng bảo hiểm sức khỏe."
+        },
+        {
+          "key": "D",
+          "text": "A, B đúng."
+        },
+        {
+          "key": "E",
+          "text": "A, B,C đúng."
+        }
+      ],
+      "correctAnswer": "E",
+      "answerSourceText": "Đáp án đúng: E. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q055",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 55,
+      "question": "Ông A mua hợp đồng Bảo hiểm Vật chất xe cho ô tô của mình. Trong thời hạn bảo hiểm, ông A bán xe cho ông B và có văn bản đề nghị DNBH chuyển giao HĐBH này cho ông B và DNBH chấp nhận. Việc chuyển giao HĐBH như trên thực hiện theo nguyên tắc cơ bản nào của bảo hiểm.",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nguyên tắc thế quyền"
+        },
+        {
+          "key": "B",
+          "text": "Nguyên tắc trung thực tuyệt đối."
+        },
+        {
+          "key": "C",
+          "text": "Nguyên tắc quyền lợi có thể được bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Nguyên tắc bồi thường."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Nguyên tắc quyền lợi có thể được bảo hiểm",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q056",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 56,
+      "question": "Theo Luật Kinh doanh bảo hiểm, nguyên tắc thế quyền không được áp dụng trong loại hợp đồng bảo hiểm nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bảo hiểm tài sản."
+        },
+        {
+          "key": "B",
+          "text": "Bảo hiểm thiệt hại."
+        },
+        {
+          "key": "C",
+          "text": "Bảo hiểm trách nhiệm."
+        },
+        {
+          "key": "D",
+          "text": "Bảo hiểm nhân thọ."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Bảo hiểm nhân thọ.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q057",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 57,
+      "question": "Chọn phương án đúng nhất về “Nguyên tắc nguyên nhân trực tiếp”:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổn thất thuộc trách nhiệm bảo hiểm phải phát sinh trực tiếp bởi một rủi ro được bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Nguyên nhân trực tiếp không nhất thiết phải là nguyên nhân ban đầu hay nguyên nhân gần nhất gây ra tổn thất."
+        },
+        {
+          "key": "C",
+          "text": "Nguyên nhân trực tiếp là nguyên nhân chi phối và có tác động gây ra tổn thất."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q058",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 58,
+      "question": "Trong khi lưu thông, xe A đâm xe B làm xe B mất kiểm soát và va chạm với người đi đường gây tai nạn. Nguyên nhân gây tai nạn cho người đi đường do xe A là nguyên nhân trực tiếp. Kết luận này là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng"
+        },
+        {
+          "key": "B",
+          "text": "Sai"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Đúng",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q059",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 59,
+      "question": "Chọn phương án đúng nhất về việc xác định số tiền mà doanh nghiệp bảo hiểm phải chi trả theo “Nguyên tắc khoán” khi xảy ra sự kiện bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số tiền thiệt hại thực tế"
+        },
+        {
+          "key": "B",
+          "text": "Số tiền đã được thỏa thuận tại hợp đồng bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Số tiền chênh lệch giữa số tiền bảo hiểm thỏa thuận tại hợp đồng bảo hiểm và thiệt hại thực tế"
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Số tiền đã được thỏa thuận tại hợp đồng bảo hiểm",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET06-Q060",
+      "setId": "SET06",
+      "setName": "Bộ đề số 06",
+      "questionNumber": 60,
+      "question": "Theo Luật Kinh doanh bảo hiểm, doanh nghiệp bảo hiểm được quyền chi trả hoa hồng đại lý bảo hiểm cho đại lý bảo hiểm theo quy định của:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Cục Quản lý, giám sát bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Bộ trưởng Bộ Tài chính"
+        },
+        {
+          "key": "D",
+          "text": "Chính phủ"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C/ Bộ trưởng Bộ Tài chính",
+      "explanation": "",
+      "sourceQuestionFile": "6.1 Bộ đề số 06.docx",
+      "sourceAnswerFile": "6.1 Bộ đề số 06.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q001",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 1,
+      "question": "Phát biểu sau đây đúng hay sai: \"Đối với đơn bảo hiểm 'mọi rủi ro lắp đặt' EAR của nhà tái bảo hiểm Munich Re, cả tổn thất trực tiếp và tổn thất gián tiếp, nguyên nhân do lỗi thiết kế, khuyết tật nguyên vật liệu đều không thuộc phạm vi bảo hiểm?\"",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng."
+        },
+        {
+          "key": "B",
+          "text": "Không"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A/ Đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q002",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 2,
+      "question": "Xe ô tô tham gia bảo hiểm thiệt hại vật chất (không tham gia điều khoản thay thế mới). Chọn phương án đúng nhất trong trường hợp xe bị tổn thất bộ phận thì chi phí khắc phục được hiểu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí sửa chữa, thay thế (đã trừ khấu hao)."
+        },
+        {
+          "key": "B",
+          "text": "Chi phí sửa chữa, thay thế và chi phí hợp lý khác như: bảo vệ hiện trường, cứu hộ. di chuyển tài sản…"
+        },
+        {
+          "key": "C",
+          "text": "Chi phí sửa chữa, thay thế (đã trừ khấu hao) và chi phí hợp lý khác như: bảo vệ hiện trường, cứu hộ. di chuyển tài sản… hiện trường, cứu hộ. di chuyển tài sản…"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Chi phí sửa chữa, thay thế (đã trừ khấu hao) và chi phí hợp lý khác như: bảo vệ",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q003",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 3,
+      "question": "Theo đơn bảo hiểm “Gián đoạn kinh doanh” của Hiệp hội bảo hiểm Vương quốc Anh (ABI), hạn mức bồi thường đối với chi phí hoạt động gia tăng được bảo hiểm thuộc hạng mục Lợi nhuận gộp để khắc phục bớt sự suy giảm doanh thu do thiệt hại gây ra là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không giới hạn."
+        },
+        {
+          "key": "B",
+          "text": "Số tiền được tính bằng cách lấy tỷ lệ Lợi nhuận gộp nhân với số doanh thu khôi phục lại được nhờ các chi phí hoạt động gia tăng đó. phục lại được nhờ các chi phí hoạt động gia tăng đó."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Số tiền được tính bằng cách lấy tỷ lệ Lợi nhuận gộp nhân với số doanh thu khôi",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q004",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 4,
+      "question": "Đối tượng bảo hiểm các công trình dân dụng đã hoàn thành (CECR) là các công trình dân dụng đã kết thúc giai đoạn xây dựng/lắp đặt và được đưa vào sử dụng. Phát biểu này đúng hay sai",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng."
+        },
+        {
+          "key": "B",
+          "text": "Sai."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q005",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 5,
+      "question": "Theo đơn bảo hiểm “Hỏa hoạn và các rủi ro đặc biệt” của Hiệp hội bảo hiểm Vương quốc Anh (ABI), trường hợp nào sau đây thuộc phạm vi bảo hiểm theo Nhóm rủi ro B - “Nổ”:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Nổ nồi hơi mà nguyên nhân là do áp suất tạo ra do hơi nước."
+        },
+        {
+          "key": "B",
+          "text": "Bình chứa bị phá huỷ do chất liệu chứa bên trong bình chứa bị nổ."
+        },
+        {
+          "key": "C",
+          "text": "Tài sản được bảo hiểm xung quanh bị phá huỷ do nổ bình chứa không phải do áp lực của hơi nước."
+        },
+        {
+          "key": "D",
+          "text": "Tài sản được bảo hiểm xung quanh bị phá huỷ do nổ nồi hơi hoặc bình chứa do áp lực hơi nước thuộc quyền sở hữu của người được bảo hiểm. phải do áp lực của hơi nước."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Tài sản được bảo hiểm xung quanh bị phá huỷ do nổ bình chứa không",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q006",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 6,
+      "question": "Theo đơn bảo hiểm mọi rủi ro xây dựng/lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re, số tiền bảo hiểm đối với Phần tổn thất vật chất (Phần I) được quy định cho mỗi và mọi vụ tổn thất có nghĩa là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số tiền bồi thường cho một vụ tổn thất không vượt quá số tiền bảo hiểm, và không giới hạn các vụ tổn thất trong thời hạn bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Giới hạn các vụ tổn thất trong thời hạn bảo hiểm, tổng số tiền bồi thường của một hoặc nhiều vụ tổn thất không vượt quá số tiền bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Không giới hạn các vụ tổn thất trong thời hạn bảo hiểm, tổng số tiền bồi thường của một hoặc nhiều vụ tổn thất không vượt quá số tiền bảo hiểm. của một hoặc nhiều vụ tổn thất không vượt quá số tiền bảo hiểm."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Không giới hạn các vụ tổn thất trong thời hạn bảo hiểm, tổng số tiền bồi thường",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q007",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 7,
+      "question": "Chi phí/các khoản tiền nào sau đây không được doanh nghiệp bảo hiểm chi trả theo hợp đồng bảo hiểm trách nhiệm nghề nghiệp cho kỹ sư, tư vấn, thiết kế:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí dọn dẹp hiện trường của tổn thất phát sinh do lỗi thiết kế của người được bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Án phí hoặc chi phí trọng tài để giải quyết tranh chấp về trách nhiệm đối với người thứ ba của người được bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Tiền phạt vi phạm hành chính của tòa án đối với người được bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "B, C đúng."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Tiền phạt vi phạm hành chính của tòa án đối với người được bảo hiểm.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q008",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 8,
+      "question": "Hàng hóa thuộc sở hữu của bên mua bảo hiểm là gỗ cây xếp trong kho có thuộc danh mục các tài sản bị loại trừ trong Quy tắc bảo hiểm “Mọi rủi ro tài sản” của Hiệp hội bảo hiểm Vương quốc Anh (ABI) không:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có."
+        },
+        {
+          "key": "B",
+          "text": "Không."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Không.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q009",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 9,
+      "question": "Theo đơn bảo hiểm thiệt hại vật chất xe cơ giới, doanh nghiệp bảo hiểm không chịu trách nhiệm đối với những rủi ro xảy ra do:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đâm va, lật đổ, chìm, rơi toàn bộ xe."
+        },
+        {
+          "key": "B",
+          "text": "Hỏa hoạn, cháy, nổ."
+        },
+        {
+          "key": "C",
+          "text": "Thiệt hại săm lốp, chụp lốp, nhãn, đề can, bạt, chắn bùn, biểu tượng trừ trường hợp các bộ phận trên tổn thất do tai nạn."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C sai. hợp các bộ phận trên tổn thất do tai nạn."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Thiệt hại săm lốp, chụp lốp, nhãn, đề can, bạt, chắn bùn, biểu tượng trừ trường",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q010",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 10,
+      "question": "Bồi thường bảo hiểm trách nhiệm dân sự của chủ xe đối với hàng hóa trên xe/vụ tổn thất được hiểu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trong mọi trường hợp, tổng số tiền bồi thường không được vượt quá mức trách nhiệm bảo hiểm/vụ tổn thất"
+        },
+        {
+          "key": "B",
+          "text": "Không giới hạn số lượng các vụ tổn thất trong suốt thời hạn bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Trường hợp trong thời hạn bảo hiểm xảy ra nhiều vụ tổn thất, tổng số tiền bồi thường hàng hóa bị tổn thất trong suốt thời hạn bảo hiểm không vượt quá tổng mức trách nhiệm bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "A, B đúng"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q011",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 11,
+      "question": "Theo đơn bảo hiểm “Hoả hoạn và các rủi ro đặc biệt” của Hiệp hội bảo hiểm Vương quốc Anh (ABI), áp dụng từ rủi ro A đến J, tài sản bị thiệt hại do nguyên nhân nào sau đây không bị loại trừ bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiệt hại đối với máy móc thiết bị do cháy phát sinh từ sự cố máy móc thiết bị khác bị hồ quang điện."
+        },
+        {
+          "key": "B",
+          "text": "Thiệt hại đối với máy móc thiết bị do đoản mạch."
+        },
+        {
+          "key": "C",
+          "text": "Thiệt hại phát sinh từ hậu quả gây ra bởi nhiễm phóng xạ."
+        },
+        {
+          "key": "D",
+          "text": "Thiệt hại do nước chảy ra từ hệ thống chữa cháy tự động Sprinkler. khác bị hồ quang điện."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Thiệt hại đối với máy móc thiết bị do cháy phát sinh từ sự cố máy móc thiết bị",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q012",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 12,
+      "question": "Theo đơn bảo hiểm mọi rủi ro xây dựng/lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re, tổn thất vật liệu, trang thiết bị lắp đặt trong khi vận chuyển trên khu vực công trường hay khi lắp đặt, tháo dỡ có được bảo hiểm không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có"
+        },
+        {
+          "key": "B",
+          "text": "Không"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Có",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q013",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 13,
+      "question": "Thiệt hại tài chính do ngừng công việc, trì hoãn hoặc mất thị trường do tác động của một rủi ro được bảo hiểm có thuộc phạm vi bảo hiểm theo Quy tắc bảo hiểm “Mọi rủi ro tài sản” của Hiệp hội bảo hiểm Vương quốc Anh (ABI) không:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có."
+        },
+        {
+          "key": "B",
+          "text": "Không."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Không.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q014",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 14,
+      "question": "Dự án X được thi công bởi 2 Nhà thầu A và B; dự án được bảo hiểm theo Đơn bảo hiểm mọi rủi ro xây dựng CAR của nhà tái bảo hiểm Munich Re (Không có Điều khoản sửa đổi bổ sung) gồm: Phần I – Tổn thất vật chất: Giá trị công trình, máy móc thiết bị chủ thầu CPM; Phần II – Trách nhiệm đối với bên thứ ba. Trong quá trình thi công, xe cẩu của nhà thầu A bất ngờ bị đổ, hỏng và gây tổn thất cho máy xúc nhà thầu B và khách tham quan công trình. Những tổn thất nào sau đây thuộc trách nhiệm bảo hiểm theo Đơn bảo hiểm mọi rủi ro xây dựng CAR:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Cần cẩu của nhà thầu A"
+        },
+        {
+          "key": "B",
+          "text": "Máy xúc của nhà thầu B"
+        },
+        {
+          "key": "C",
+          "text": "Khách thăm quan công trình"
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q015",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 15,
+      "question": "Trong thời hạn bảo hiểm của hợp đồng bảo hiểm thiệt hại vật chất xe xe ô tô, trường hợp xe để trong garage bị cháy toàn bộ do chập ắc quy, doanh nghiệp bảo hiểm chi trả bồi thường như thế nào:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bồi thường toàn bộ xe."
+        },
+        {
+          "key": "B",
+          "text": "Bồi thường toàn bộ xe trừ ắc quy."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Bồi thường toàn bộ xe trừ ắc quy.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q016",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 16,
+      "question": "Rủi ro nào sau đây là rủi ro cần phải xem xét đến yếu tố tích tụ rủi ro theo Đơn bảo hiểm “Hoả hoạn và các rủi ro đặc biệt” của Hiệp hội bảo hiểm Vương quốc Anh (ABI):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Gây rối, đình công, bế xưởng."
+        },
+        {
+          "key": "B",
+          "text": "Hoả hoạn."
+        },
+        {
+          "key": "C",
+          "text": "Giông, bão, lụt."
+        },
+        {
+          "key": "D",
+          "text": "Máy bay rơi."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Giông, bão, lụt.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q017",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 17,
+      "question": "Tại thời điểm tổn thất, nếu số tiền bảo hiểm của máy móc thiết bị chủ thầu (CPM) theo quy tắc bảo hiểm của nhà tái bảo hiểm Munich Re nhỏ hơn giá trị thay thế mới thì phương án bồi thường nào sau đây đúng (Giả sử máy móc thiết bị hư hỏng và không có giá trị thu hồi):",
+      "options": [
+        {
+          "key": "A",
+          "text": "Số tiền bồi thường = Chi phí khắc phục - Khấu hao tài sản."
+        },
+        {
+          "key": "B",
+          "text": "Số tiền bồi thường = {Chi phí khắc phục x (Số tiền bảo hiểm/Giá trị thay thế mới của tài sản được bảo hiểm) - Mức miễn thường có khấu trừ} của tài sản được bảo hiểm) - Mức miễn thường có khấu trừ}."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Số tiền bồi thường = {Chi phí khắc phục x (Số tiền bảo hiểm/Giá trị thay thế mới",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q018",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 18,
+      "question": "Theo đơn bảo hiểm thiệt hại vật chất xe cơ giới (không có Điều khoản sửa đổi bổ sung), doanh nghiệp bảo hiểm bồi thường cho người được bảo hiểm đối với thiệt hại vật chất xe cơ giới do tai nạn bất ngờ, không lường trước nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Mất cắp, mất cướp toàn bộ xe (có kết luận của cơ quan Công an)."
+        },
+        {
+          "key": "B",
+          "text": "Mất cắp bộ phận xe."
+        },
+        {
+          "key": "C",
+          "text": "Đá văng trên đường làm vỡ kính xe"
+        },
+        {
+          "key": "D",
+          "text": "A, C đúng."
+        },
+        {
+          "key": "E",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q019",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 19,
+      "question": "Mục đích của việc thỏa thuận giới hạn địa lý/ lãnh thổ (Geographical/ Territorial Limits) trong hợp đồng bảo hiểm trách nhiệm công cộng là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp bảo hiểm chỉ xem xét giải quyết bồi thường đối với những hành vi gây thiệt hại của người được bảo hiểm và khiếu nại của người thứ ba phải được lập trong phạm vi lãnh thổ/ địa lý đã thỏa thuận trong hợp đồng bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp bảo hiểm chỉ xem xét giải quyết bồi thường đối với những khiếu nại được lập của người thứ ba trong phạm vi lãnh thổ/ địa lý đã thỏa thuận trong hợp đồng bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Doanh nghiệp bảo hiểm chỉ xem xét giải quyết bồi thường đối với những hành vi gây thiệt hại của người được bảo hiểm phát sinh trong phạm vi lãnh thổ/địa lý đã thỏa thuận trong hợp đồng bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "Doanh nghiệp bảo hiểm chỉ xem xét giải quyết bồi thường đối với những khiếu nại được lập của người thứ ba theo luật và tập quán áp dụng trong phạm vi lãnh thổ/ địa lý đã thỏa thuận trong hợp đồng bảo hiểm. gây thiệt hại của người được bảo hiểm phát sinh trong phạm vi lãnh thổ/địa lý đã thỏa thuận trong hợp đồng bảo hiểm."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Doanh nghiệp bảo hiểm chỉ xem xét giải quyết bồi thường đối với những hành vi",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q020",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 20,
+      "question": "Cách xác định lợi nhuận gộp theo Đơn bảo hiểm “Gián đoạn kinh doanh” của Hiệp hội bảo hiểm Vương quốc Anh (ABI) nào sau đây không đúng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Lợi nhuận gộp là lợi nhuận ròng trước thuế cộng chi phí cố định."
+        },
+        {
+          "key": "B",
+          "text": "Lợi nhuận gộp là lợi nhuận kinh doanh thuần sau thuế và chi phí cố định."
+        },
+        {
+          "key": "C",
+          "text": "Lợi nhuận gộp được xác định bằng doanh thu trừ đi chi phí biến đổi và các chi phí cố định mà người được bảo hiểm tự bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "Lợi nhuận gộp = (Doanh thu + Giá trị hàng tồn kho cuối kỳ + Giá trị sản phẩm dở dang cuối kỳ) – (Giá trị hàng tồn kho đầu kỳ + Giá trị sản phẩm dở dang đầu kỳ + Các khoản chi phí hoạt động không được bảo hiểm)."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Lợi nhuận gộp là lợi nhuận kinh doanh thuần sau thuế và chi phí cố định.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q021",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 21,
+      "question": "Nhóm rủi ro A trong Đơn bảo hiểm “Hoả hoạn và các rủi ro đặc biệt” của Hiệp hội bảo hiểm Vương quốc Anh (ABI) không bảo hiểm cho trường hợp nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tổn thất hoặc thiệt hại do phá dỡ để ngăn chặn đám cháy lây lan."
+        },
+        {
+          "key": "B",
+          "text": "Tổn thất hoặc thiệt hại do hậu quả của việc cháy rừng."
+        },
+        {
+          "key": "C",
+          "text": "Tổn thất hoặc thiệt hại do dùng nước để chữa cháy."
+        },
+        {
+          "key": "D",
+          "text": "Tổn thất hoặc thiệt hại do khói xuất phát từ đám cháy nhà máy lân cận."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Tổn thất hoặc thiệt hại do hậu quả của việc cháy rừng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q022",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 22,
+      "question": "Chọn phương án sai về bảo hiểm trách nhiệm đối với người thứ ba theo Đơn bảo hiểm mọi rủi ro xây dựng/lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp bảo hiểm chỉ chịu trách nhiệm trong thời gian xây dựng – lắp đặt, không chịu trách nhiệm trong thời gian bảo hành"
+        },
+        {
+          "key": "B",
+          "text": "Doanh nghiệp bảo hiểm chịu trách nhiệm từ khi khởi công công trình cho đến khi công trình bàn giao hay đưa vào sử dụng cộng thêm thời gian bảo hành trong mọi trường hợp."
+        },
+        {
+          "key": "C",
+          "text": "Thiệt hại đối với người và tài sản của bên thứ ba do người được bảo hiểm gây ra công trình bàn giao hay đưa vào sử dụng cộng thêm thời gian bảo hành trong mọi trường hợp."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Doanh nghiệp bảo hiểm chịu trách nhiệm từ khi khởi công công trình cho đến khi",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q023",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 23,
+      "question": "Theo Luật Kinh doanh bảo hiểm, phát biểu nào dưới đây đúng:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bên mua bảo hiểm là tổ chức, cá nhân giao kết hợp đồng bảo hiểm với doanh nghiệp bảo hiểm và đóng phí bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Người thụ hưởng là tổ chức, cá nhân được doanh nghiệp bảo hiểm chỉ định để nhận tiền bảo hiểm theo thỏa thuận trong hợp đồng bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Bên mua bảo hiểm và người được bảo hiểm không thể là người thụ hưởng."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng. nghiệp bảo hiểm và đóng phí bảo hiểm."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Bên mua bảo hiểm là tổ chức, cá nhân giao kết hợp đồng bảo hiểm với doanh",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q024",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 24,
+      "question": "Theo Luật Kinh doanh bảo hiểm, một trong các đối tượng bảo hiểm của hợp đồng bảo hiểm tài sản là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trách nhiệm dân sự của người được bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Quyền tài sản"
+        },
+        {
+          "key": "C",
+          "text": "Thiệt hại do gián đoạn kinh doanh"
+        },
+        {
+          "key": "D",
+          "text": "B, C đúng"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Quyền tài sản",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q025",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 25,
+      "question": "Đối tượng bảo hiểm tài sản là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tòa nhà, đồ vật cố định và trang trí trong tòa nhà."
+        },
+        {
+          "key": "B",
+          "text": "Máy móc thiết bị."
+        },
+        {
+          "key": "C",
+          "text": "Nguyên vật liệu, thành phẩm, bán thành phẩm thuộc hoạt động sản xuất kinh doanh của người được bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q026",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 26,
+      "question": "Theo Luật Kinh doanh bảo hiểm, trong hợp đồng bảo hiểm tài sản, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm, cơ sở để xác định số tiền bồi thường mà doanh nghiệp bảo hiểm phải trả cho người được bảo hiểm là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giá thị trường của tài sản được bảo hiểm tại thời điểm, nơi xảy ra tổn thất, mức độ thiệt hại thực tế."
+        },
+        {
+          "key": "B",
+          "text": "Giá thị trường của tài sản được bảo hiểm tại thời điểm tham gia bảo hiểm và mức độ thiệt hại thực tế"
+        },
+        {
+          "key": "C",
+          "text": "Giá trị sổ sách của tài sản được bảo hiểm tại thời điểm tham gia bảo hiểm và cức độ thiệt hại thực tế"
+        },
+        {
+          "key": "D",
+          "text": "Giá trị thỏa thuận độ thiệt hại thực tế."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Giá thị trường của tài sản được bảo hiểm tại thời điểm, nơi xảy ra tổn thất, mức",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q027",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 27,
+      "question": "Trong bảo hiểm tài sản, thông thường, giới hạn phụ của các điều khoản sửa đổi bổ sung không vượt quá 10% số tiền bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng."
+        },
+        {
+          "key": "B",
+          "text": "Sai."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q028",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 28,
+      "question": "Theo Luật Kinh doanh bảo hiểm, đối với bảo hiểm tài sản, trường hợp người được bảo hiểm không thực hiện các biện pháp bảo đảm an toàn cho đối tượng bảo hiểm thì doanh nghiệp bảo hiểm có quyền:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Ấn định một thời hạn để người được bảo hiểm thực hiện các biện pháp đảm bảo an toàn cho đối tượng bảo hiểm"
+        },
+        {
+          "key": "B",
+          "text": "Nếu hết thời hạn để người được bảo hiểm thực hiện các biện pháp đảm bảo an toàn mà các biện pháp đó vẫn không được thực hiện thì doanh nghiệp bảo hiểm có quyền tăng phí bảo hiểm"
+        },
+        {
+          "key": "C",
+          "text": "Nếu hết thời hạn để người được bảo hiểm thực hiện các biện pháp đảm bảo an toàn mà các biện pháp đó vẫn không được thực hiện thì doanh nghiệp bảo hiểm có quyền đơn phương chấm dứt thực hiện hợp đồng bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q029",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 29,
+      "question": "\"Trong bảo hiểm tài sản, đơn vị rủi ro (ngôi nhà) được coi là cách biệt về mặt không gian nếu giữa các ngôi nhà đảm bảo tối thiểu một khoảng cách nào đó\". Phát biểu trên là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Đúng."
+        },
+        {
+          "key": "B",
+          "text": "Sai."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q030",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 30,
+      "question": "Theo Quy tắc bảo hiểm ‘Mọi rủi ro tài sản\" của Hiệp hội bảo hiểm Vương quốc Anh (ABI), chi phí khắc phục thiệt hại gây ra do hệ thống cung cấp nước, điện, khí đốt hoặc nhiên liệu bị gián đoạn hoặc hệ thống thoát thải nối với khu vực được bảo hiểm bị hư hỏng có thuộc trách nhiệm bảo hiểm không:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có."
+        },
+        {
+          "key": "B",
+          "text": "Không."
+        },
+        {
+          "key": "C",
+          "text": "Không, trừ khi thiệt hại xảy ra tiếp theo do một nguyên nhân khác không bị loại trừ trong Quy tắc bảo hiểm này gây ra. trừ trong Quy tắc bảo hiểm này gây ra."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. Không, trừ khi thiệt hại xảy ra tiếp theo do một nguyên nhân khác không bị loại",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q031",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 31,
+      "question": "Thiết bị điện tử, máy tính, thiết bị xử lý dữ liệu bị thiệt hại do hỏa hoạn gây ra bởi các máy móc thiết bị khác có được bảo hiểm theo Quy tắc bảo hiểm \"Mọi rủi ro tài sản\" của Hiệp hội bảo hiểm Vương quốc Anh (ABI) không:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có."
+        },
+        {
+          "key": "B",
+          "text": "Không."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Có.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q032",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 32,
+      "question": "Đối tượng có thể được bảo hiểm theo Phần I- Phần tổn thất vật chất của Đơn bảo hiểm xây dựng/lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re, là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công trình xây dựng, lắp đặt"
+        },
+        {
+          "key": "B",
+          "text": "Tài sản trên và xung quanh công trường thuộc quyền sở hữu, chăm sóc của người được bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Trách nhiệm đối với người thứ ba về người và tài sản."
+        },
+        {
+          "key": "D",
+          "text": "B, C đúng"
+        },
+        {
+          "key": "E",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. B, C đúng",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q033",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 33,
+      "question": "Thông thường, giới hạn mức trách nhiệm bảo hiểm đối với bên thứ ba về người và tài sản theo Đơn bảo hiểm mọi rủi ro xây dựng/lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re được các nhà nhận tái bảo hiểm trên thế giới chấp nhận là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không có giới hạn"
+        },
+        {
+          "key": "B",
+          "text": "Không vượt quá 50% số tiền bảo hiểm của Phần I- Tổn thất vật chất"
+        },
+        {
+          "key": "C",
+          "text": "Không vượt quá 75% số tiền bảo hiểm của Phần I- Tổn thất vật chất"
+        },
+        {
+          "key": "D",
+          "text": "Không vượt quá 90% số tiền bảo hiểm của Phần I- Tổn thất vật chất"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Không vượt quá 50% số tiền bảo hiểm của Phần I- Tổn thất vật chất",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q034",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 34,
+      "question": "Khi tham gia bảo hiểm sức khỏe với quyền lợi bảo hiểm thương tật do tai nạn, trường hợp người được bảo hiểm bị thương tật bộ phận do tai nạn, doanh nghiệp bảo hiểm sẽ chi trả số tiền nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "100% số tiền bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Số tiền chi trả tính theo bảng tỷ lệ bồi thường thương tật."
+        },
+        {
+          "key": "C",
+          "text": "Số tiền chi phí xét nghiệm do người được bảo hiểm yêu cầu."
+        },
+        {
+          "key": "D",
+          "text": "A, B, C đúng."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Số tiền chi trả tính theo bảng tỷ lệ bồi thường thương tật.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q035",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 35,
+      "question": "Chọn phương án đúng nhất: Cơ sở giải quyết bồi thường đối với Phần II- Trách nhiệm đối với bên thứ ba trong Đơn bảo hiểm mọi rủi ro xây dựng, lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiệt hại về người và tài sản đối với bên thứ ba là hậu quả của hành vi bất cẩn/ sai sót mà người được bảo hiểm phải chịu trách nhiệm theo quy định của pháp luật"
+        },
+        {
+          "key": "B",
+          "text": "Phải có thiệt hại về tài sản và/hoặc người."
+        },
+        {
+          "key": "C",
+          "text": "Tổng số tiền bồi thường đối với Phần II có thể vượt quá mức trách nhiệm bảo hiểm theo Phần I (Phần tổn thất vật chất)"
+        },
+        {
+          "key": "D",
+          "text": "A, B đúng"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q036",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 36,
+      "question": "Theo quy tắc bảo hiểm mọi rủi ro xây dựng/lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re (không có thỏa thuận đặc biệt theo điều khoản bổ sung): Trong khi thi công công trình, khu nhà dân bên cạnh bất ngờ sụp đổ do rung lắc trong quá trình thi công của bộ phận chống đỡ công trình. Tổn thất khu nhà dân có thuộc trách nhiệm bảo hiểm không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có"
+        },
+        {
+          "key": "B",
+          "text": "Không"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Không.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q037",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 37,
+      "question": "Theo pháp luật Việt Nam về kinh doanh bảo hiểm, điều kiện đối với tổ chức hoạt động đại lý bảo hiểm không phải là tổ chức tín dụng và chi nhánh ngân hàng nước ngoài phải có tối thiểu bao nhiêu nhân viên trực tiếp thực hiện hoạt động đại lý bảo hiểm?",
+      "options": [
+        {
+          "key": "A",
+          "text": "1 nhân viên"
+        },
+        {
+          "key": "B",
+          "text": "3 nhân viên"
+        },
+        {
+          "key": "C",
+          "text": "5 nhân viên"
+        },
+        {
+          "key": "D",
+          "text": "10 nhân viên"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. 3 nhân viên",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q038",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 38,
+      "question": "Chọn phương án đúng: Cây cầu A tham gia Đơn bảo hiểm mọi rủi ro xây dựng CAR của nhà tái bảo hiểm Munich Re (Đơn không kèm điều kiện sửa đổi bổ sung). Do lỗi thiết kế, trụ cầu bị đổ, dẫn đến gầm cây cầu A cũng bị tổn thất. Hạng mục nào không thuộc phạm vi bảo hiểm của Đơn CAR:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Trụ cầu"
+        },
+        {
+          "key": "B",
+          "text": "Gầm cầu"
+        },
+        {
+          "key": "C",
+          "text": "A, B đúng"
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C. A, B đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q039",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 39,
+      "question": "Nội dung nào sau đây không thuộc đối tượng bảo hiểm của Đơn bảo hiểm \"Gián đoạn kinh doanh\" của Hiệp hội bảo hiểm Vương quốc Anh (ABI)?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí cố định."
+        },
+        {
+          "key": "B",
+          "text": "Chi phí biến đổi."
+        },
+        {
+          "key": "C",
+          "text": "Lợi nhuận kinh doanh."
+        },
+        {
+          "key": "D",
+          "text": "Chi phí thuê nhà xưởng do hậu quả của tổn thất theo thỏa thuận trong hợp đồng bảo hiểm."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Chi phí biến đổi.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q040",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 40,
+      "question": "Ông A tham gia 02 hợp đồng bảo hiểm chi phí y tế tại 02 doanh nghiệp bảo hiểm X và Y, giới hạn chi trả chi phí y tế tại mỗi hợp đồng bảo hiểm là 10 triệu đồng/lần nằm viện. Trong thời hạn bảo hiểm, ông A nằm viện điều trị, chi phí cho đợt nằm viện này là 6 triệu đồng. Số tiền mà ông A sẽ được các doanh nghiệp bảo hiểm chi trả cho đợt nằm viện điều trị này là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "6 triệu đồng."
+        },
+        {
+          "key": "B",
+          "text": "10 triệu đồng."
+        },
+        {
+          "key": "C",
+          "text": "12 triệu đồng."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. 6 triệu đồng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q041",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 41,
+      "question": "Theo Luật Kinh doanh bảo hiểm, trong bảo hiểm trách nhiệm, doanh nghiệp bảo hiểm không phải trả cho người được bảo hiểm khoản tiền nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Khoản tiền mà theo quy định của pháp luật người được bảo hiểm có trách nhiệm bồi thường cho người thứ ba"
+        },
+        {
+          "key": "B",
+          "text": "Chi phí liên quan đến việc giải quyết tranh chấp về trách nhiệm đối với người thứ ba"
+        },
+        {
+          "key": "C",
+          "text": "Lãi phải trả cho người thứ ba do người được bảo hiểm chậm trả tiền bồi thường theo chỉ dẫn của doanh nghiệp bảo hiểm"
+        },
+        {
+          "key": "D",
+          "text": "Khoản thiệt hại do bên thứ ba gây ra cho bên mua bảo hiểm"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D/ Khoản thiệt hại do bên thứ ba gây ra cho bên mua bảo hiểm.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q042",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 42,
+      "question": "Trong bảo hiểm nhân thọ, bảo hiểm sức khỏe, tai nạn là một sự kiện hoặc một chuỗi sự kiện liên tục, khách quan, xảy ra do tác động của một lực, một vật bất ngờ từ bên ngoài... Sự kiện hoặc chuỗi sự kiện nêu trên phải là nguyên nhân trực tiếp, duy nhất và không liên quan đến bất kỳ nguyên nhân nào khác gây ra thương tật hoặc tử vong cho người được bảo hiểm trong vòng bao nhiêu ngày kể từ ngày xảy ra sự kiện đó?",
+      "options": [
+        {
+          "key": "A",
+          "text": "90 ngày."
+        },
+        {
+          "key": "B",
+          "text": "120 ngày."
+        },
+        {
+          "key": "C",
+          "text": "150 ngày."
+        },
+        {
+          "key": "D",
+          "text": "180 ngày"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. 180 ngày.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q043",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 43,
+      "question": "Phát biểu nào sau đây đúng về Quỹ dự trữ bắt buộc?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Doanh nghiệp bảo hiểm, doanh nghiệp tái bảo hiểm, chi nhánh nước ngoài tại Việt Nam phải trích lập quỹ dự trữ bắt buộc để bổ sung vốn chủ sở hữu và bảo đảm khả năng thanh toán."
+        },
+        {
+          "key": "B",
+          "text": "Quỹ dự trữ bắt buộc được trích hằng năm theo tỷ lệ 05% lợi nhuận sau thuế cho đến khi bằng mức tối đa theo quy định của Chính phủ."
+        },
+        {
+          "key": "C",
+          "text": "Ngoài quỹ dự trữ bắt buộc, doanh nghiệp bảo hiểm, doanh nghiệp tái bảo hiểm, chi nhánh nước ngoài tại Việt Nam có thể lập các quỹ dự trữ khác từ lợi nhuận sau thuế của năm tài chính theo quy định tại điều lệ của doanh nghiệp bảo hiểm, doanh nghiệp tái bảo hiểm, quy chế tổ chức và hoạt động của chi nhánh nước ngoài tại Việt Nam."
+        },
+        {
+          "key": "D",
+          "text": "A & C đúng"
+        },
+        {
+          "key": "E",
+          "text": "A, B & C đúng"
+        }
+      ],
+      "correctAnswer": "E",
+      "answerSourceText": "Đáp án đúng: E. A, B & C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q044",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 44,
+      "question": "Khi có sự thay đổi những yếu tố làm cơ sở để tính phí bảo hiểm dẫn đến giảm các rủi ro được bảo hiểm, căn cứ thỏa thuận trong hợp đồng bảo hiểm, bên mua bảo hiểm có quyền yêu cầu doanh nghiệp bảo hiểm, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài thực hiện một trong các nội dung sau đây",
+      "options": [
+        {
+          "key": "A",
+          "text": "Giảm phí bảo hiểm cho thời gian còn lại của hợp đồng bảo hiểm; tăng số tiền bảo hiểm cho thời gian còn lại của hợp đồng bảo hiểm; kéo dài thời hạn bảo hiểm;"
+        },
+        {
+          "key": "B",
+          "text": "Mở rộng phạm vi bảo hiểm cho thời gian còn lại của hợp đồng bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Thu hẹp phạm vi bảo hiểm cho thời gian còn lại của hợp đồng bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "A & B đúng"
+        },
+        {
+          "key": "E",
+          "text": "A, B & C đúng"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A & B đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q045",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 45,
+      "question": "Theo quy định pháp luật hiện hành, mức vốn điều lệ quy định cho Doanh nghiệp Bảo hiểm (theo thứ tự: Phi Nhân thọ, Nhân thọ) là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "70; 140 tỷ đồng"
+        },
+        {
+          "key": "B",
+          "text": "400; 700 tỷ đồng"
+        },
+        {
+          "key": "C",
+          "text": "750; 400 tỷ đồng"
+        },
+        {
+          "key": "D",
+          "text": "400; 750 tỷ đồng"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. 400; 750 tỷ đồng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q046",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 46,
+      "question": "Theo đơn bảo hiểm \"Hỏa hoạn và các rủi ro đặc biệt\" của Hiệp hội bảo hiểm Vương quốc Anh (ABI), nếu tham gia bảo hiểm rủi ro A, G thì tài sản nào sau đây được bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Công trình đang thi công, cải tạo nhưng tất cả cửa ra vào, cửa sổ và các ô mở khác đã được hoàn thành để chống giông, bão."
+        },
+        {
+          "key": "B",
+          "text": "Các trang thiết bị lắp đặt phía ngoài."
+        },
+        {
+          "key": "C",
+          "text": "Biển quảng cáo, hàng rào."
+        },
+        {
+          "key": "D",
+          "text": "Tài sản di động để ngoài trời. khác đã được hoàn thành để chống giông, bão."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A/ Công trình đang thi công, cải tạo nhưng tất cả cửa ra vào, cửa sổ và các ô mở",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q047",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 47,
+      "question": "Theo luật kinh doanh bảo hiểm, trong hoạt động đại lý bảo hiểm, doanh nghiệp bảo hiểm có quyền:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Tuyển dụng đại lý bảo hiểm và giao kết hợp đồng đại lý bảo hiểm, quyết định mức chi trả hoa hồng đại lý bảo hiểm trong hợp đồng đại lý bảo hiểm không vượt quá mức tối đa theo quy định của Bộ trưởng Bộ tài chính."
+        },
+        {
+          "key": "B",
+          "text": "Không phải chịu trách nhiệm về hợp đồng bảo hiểm do đại lý thu xếp, giao kết trong trường hợp đại lý bảo hiểm vi phạm hợp đồng đại lý bảo hiểm, gây thiệt hại dến quyền, lợi ích hợp pháp của người được bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Nhận và quản lý tiền ký quỹ hoặc tài sản thế chấp của đại lý bảo hiểm trong mọi trường hợp"
+        },
+        {
+          "key": "D",
+          "text": "Tuyển dụng đại lý bảo hiểm và giao kết hợp đồng đại lý bảo hiểm, chủ động quyết định mức chi trả hoa hồng đại lý bảo hiểm trong hợp đồng đại lý bảo hiểm. chi trả hoa hồng đại lý bảo hiểm trong hợp đồng đại lý bảo hiểm không vượt quá mức tối đa theo quy định của Bộ trưởng Bộ tài chính."
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Tuyển dụng đại lý bảo hiểm và giao kết hợp đồng đại lý bảo hiểm, quyết định mức",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q048",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 48,
+      "question": "Tổn thất hoặc thiệt hại do cháy đối với các thiết bị hoặc hệ thống điện được bảo hiểm theo Điều khoản Bảo hiểm Thiết bị điện 4A/4B phát sinh do hoặc gây ra bởi sự quá tải, quá áp, đoản mạch, phóng hồ quang điện, tự nung nóng hay bị rò điện vì bất kỳ nguyên nhân nào, điền vào chỗ trống:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Bao gồm cả sét đánh"
+        },
+        {
+          "key": "B",
+          "text": "Không bao gồm cả sét đánh"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Bao gồm cả sét đánh",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q049",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 49,
+      "question": "Theo Quy tắc bảo hiểm “Mọi rủi ro tài sản” của Hiệp hội bảo hiểm Vương quốc Anh (ABI), thiệt hại vật chất đối với tài sản được bảo hiểm do cháy hoặc nổ phát sinh từ việc trục trặc của các dữ liệu điện tử có được bảo hiểm không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không."
+        },
+        {
+          "key": "B",
+          "text": "Có, nếu không bị loại trừ bởi các điều kiện khác của Quy tắc này"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B. Có, nếu không bị loại trừ bởi các điều kiện khác của Quy tắc này.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q050",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 50,
+      "question": "Theo Luật Kinh doanh bảo hiểm, đối với tổn thất do hao mòn tự nhiên hoặc do bản chất vốn có của tài sản, doanh nghiệp bảo hiểm sẽ:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Không chịu trách nhiệm bồi thường (trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm)"
+        },
+        {
+          "key": "B",
+          "text": "Chịu trách nhiệm bồi thường 70% tổn thất"
+        },
+        {
+          "key": "C",
+          "text": "Chịu trách nhiệm bồi thường 50% tổn thất"
+        },
+        {
+          "key": "D",
+          "text": "Chịu trách nhiệm bồi thường 30% tổn thất hợp đồng bảo hiểm)"
+        }
+      ],
+      "correctAnswer": "A",
+      "answerSourceText": "Đáp án đúng: A. Không chịu trách nhiệm bồi thường (trừ trường hợp có thỏa thuận khác trong",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q051",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 51,
+      "question": "Theo Luật Kinh doanh bảo hiểm, trong bảo hiểm trách nhiệm dân sự:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Người thứ ba không có quyền trực tiếp yêu cầu doanh nghiệp bảo hiểm, chi nhánh doanh nghiệp bảo hiểm phi nhân thọ nước ngoài bồi thường, trừ trường hợp pháp luật có quy định khác."
+        },
+        {
+          "key": "B",
+          "text": "Người thứ ba được trực tiếp yêu cầu doanh nghiệp bảo hiểm bồi thường."
+        },
+        {
+          "key": "C",
+          "text": "Doanh nghiệp bảo hiểm có quyền thay mặt người được bảo hiểm để thương lượng với người thứ ba về mức độ bồi thường thiệt hại, trừ trường hợp có thỏa thuận khác trong hợp đồng bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "A, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D/ A, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q052",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 52,
+      "question": "Rủi ro thuần túy là rủi ro có hậu quả:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Liên quan đến khả năng đầu cơ"
+        },
+        {
+          "key": "B",
+          "text": "Liên quan đến khả năng tổn thất"
+        },
+        {
+          "key": "C",
+          "text": "Liên quan đến khả năng đầu cơ và khả năng tổn thất"
+        },
+        {
+          "key": "D",
+          "text": "Không phương án nào đúng"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B/ Liên quan đến khả năng tổn thất.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q053",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 53,
+      "question": "Theo Luật Kinh doanh bảo hiểm, phát biểu nào sau đây sai về quyền và nghĩa vụ của doanh nghiệp bảo hiểm:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Yêu cầu bên mua bảo hiểm áp dụng các biện pháp để phòng, hạn chế tổn thất theo quy định của pháp luật"
+        },
+        {
+          "key": "B",
+          "text": "Yêu cầu người thứ ba bồi hoàn số tiền mà doanh nghiệp bảo hiểm đã bồi thường cho người được bảo hiểm đối với thiệt hại về tài sản, lợi ích kinh tế hoặc nghĩa vụ thực hiện hợp đồng hoặc nghĩa vụ theo pháp luật, trách nhiệm dân sự do người thứ ba gây ra"
+        },
+        {
+          "key": "C",
+          "text": "Chuyển giao hợp đồng bảo hiểm theo thỏa thuận trong hợp đồng bảo hiểm hoặc theo quy định của pháp luật"
+        },
+        {
+          "key": "D",
+          "text": "Lưu trữ hồ sơ theo quy định của pháp luật theo quy định của pháp luật."
+        }
+      ],
+      "correctAnswer": "C",
+      "answerSourceText": "Đáp án đúng: C/ Chuyển giao hợp đồng bảo hiểm theo thỏa thuận trong hợp đồng bảo hiểm hoặc",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q054",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 54,
+      "question": "Chọn phương án đúng nhất: Thuật ngữ “Sản Phẩm” trong bảo hiểm trách nhiệm sản phẩm được hiểu là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hàng hóa (bao gồm thùng/hộp chứa hàng, bao bì, hướng dẫn sử dụng) đã được bán, cung cấp hoặc sửa chữa, thay thế, bảo hành bởi người được bảo hiểm."
+        },
+        {
+          "key": "B",
+          "text": "Hàng hóa đã rời khỏi sự kiểm soát của người được bảo hiểm."
+        },
+        {
+          "key": "C",
+          "text": "Hàng hóa trong phạm vi nhà xưởng của người được bảo hiểm."
+        },
+        {
+          "key": "D",
+          "text": "A, B đúng."
+        },
+        {
+          "key": "E",
+          "text": "A, C đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. A, B đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q055",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 55,
+      "question": "Ông A tham gia bảo hiểm chi phí y tế, thời hạn 01 năm kể từ ngày 01/01/2023. Hợp đồng bảo hiểm có thỏa thuận về áp dụng thời gian chờ là 30 ngày đối với trường hợp điều trị bệnh thông thường. Ngày 15/01/2023, ông A bị đau dạ dày phải nhập viện phẫu thuật. Đợt điều trị kéo dài 07 ngày. Trường hợp này doanh nghiệp bảo hiểm chi trả quyền lợi bảo hiểm nào sau đây?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Quyền lợi trợ cấp nằm viện."
+        },
+        {
+          "key": "B",
+          "text": "Quyền lợi chi phí y tế thực tế."
+        },
+        {
+          "key": "C",
+          "text": "Quyền lợi phẫu thuật."
+        },
+        {
+          "key": "D",
+          "text": "Không chi trả."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. Không chi trả.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q056",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 56,
+      "question": "Theo Luật Kinh doanh bảo hiểm, loại hợp đồng bảo hiểm nào sau đây thuộc loại hình bảo hiểm phi nhân thọ?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Hợp đồng bảo hiểm sức khỏe"
+        },
+        {
+          "key": "B",
+          "text": "Hợp đồng bảo hiểm trách nhiệm"
+        },
+        {
+          "key": "C",
+          "text": "Hợp đồng bảo hiểm trọn đời"
+        },
+        {
+          "key": "D",
+          "text": "Hợp đồng bảo hiểm liên kết đầu tư"
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B/ Hợp đồng bảo hiểm trách nhiệm.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q057",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 57,
+      "question": "Theo đơn bảo hiểm trách nhiệm dân sự hàng hóa trên xe của chủ xe cơ giới: Trong quá trình vận chuyển, xe bị tai nạn làm hàng hóa trên xe bị tổn thất. Trường hợp này, doanh nghiệp bảo hiểm bồi thường cho người được bảo hiểm những chi phí nào sau đây:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Chi phí xếp dỡ hàng hóa tổn thất."
+        },
+        {
+          "key": "B",
+          "text": "Chi phí lưu kho, bãi hàng hóa tổn thất."
+        },
+        {
+          "key": "C",
+          "text": "Chi phí thuê xe khác để tiếp tục chở hàng còn tốt về địa điểm giao hàng."
+        },
+        {
+          "key": "D",
+          "text": "A, B đúng."
+        },
+        {
+          "key": "E",
+          "text": "A, B, C đúng"
+        }
+      ],
+      "correctAnswer": "E",
+      "answerSourceText": "Đáp án đúng: E/ A, B, C đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q058",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 58,
+      "question": "Theo đơn bảo hiểm “Gián đoạn kinh doanh” của Hiệp hội bảo hiểm Vương quốc Anh (ABI), các chi phí hoạt động gia tăng thêm ngoài chi phí hoạt động gia tăng thuộc hạng mục Lợi nhuận gộp có thể được bảo hiểm trong loại hình bảo hiểm gián đoạn kinh doanh không?",
+      "options": [
+        {
+          "key": "A",
+          "text": "Có."
+        },
+        {
+          "key": "B",
+          "text": "Không."
+        }
+      ],
+      "correctAnswer": "B",
+      "answerSourceText": "Đáp án đúng: B/ Không.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q059",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 59,
+      "question": "Chọn phương án đúng nhất: Cơ sở giải quyết bồi thường đối với Phần II - Trách nhiệm đối với bên thứ ba trong Đơn bảo hiểm mọi rủi ro xây dựng, lắp đặt (CAR/EAR) của nhà tái bảo hiểm Munich Re là:",
+      "options": [
+        {
+          "key": "A",
+          "text": "Thiệt hại về người và tài sản đối với bên thứ ba là hậu quả của hành vi bất cẩn/ sai sót mà người được bảo hiểm phải chịu trách nhiệm theo quy định của pháp luật."
+        },
+        {
+          "key": "B",
+          "text": "Phải có thiệt hại về tài sản và/hoặc người."
+        },
+        {
+          "key": "C",
+          "text": "Tổng số tiền bồi thường đối với Phần II có thể vượt quá mức trách nhiệm bảo hiểm theo Phần I (Phần tổn thất vật chất)"
+        },
+        {
+          "key": "D",
+          "text": "A, B đúng."
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D/ A, B đúng.",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
+      "topicId": null,
+      "topicName": null,
+      "sourcePage": null
+    },
+    {
+      "id": "SET07-Q060",
+      "setId": "SET07",
+      "setName": "Bộ đề số 07",
+      "questionNumber": 60,
+      "question": "Điền vào chỗ _______: \"Trường hợp đã xác định được vụ tai nạn thuộc phạm vi bồi thường thiệt hại, doanh nghiệp bảo hiểm phải tạm ứng bồi thường __________ mức bồi thường bảo hiểm ước tính theo quy định cho một người trong một vụ tai nạn đối với trường hợp tử vong\"",
+      "options": [
+        {
+          "key": "A",
+          "text": "10%"
+        },
+        {
+          "key": "B",
+          "text": "30%"
+        },
+        {
+          "key": "C",
+          "text": "50%"
+        },
+        {
+          "key": "D",
+          "text": "70%"
+        }
+      ],
+      "correctAnswer": "D",
+      "answerSourceText": "Đáp án đúng: D. 70%",
+      "explanation": "",
+      "sourceQuestionFile": "7.1 Bộ đề số 07.docx",
+      "sourceAnswerFile": "7.1 Bộ đề số 07.docx",
+      "verificationStatus": "verified",
+      "verificationNotes": "Đối chiếu theo tài liệu nguồn gộp câu hỏi và đáp án đúng do người dùng cung cấp; kiểm tra đủ câu, phương án và khóa đáp án.",
       "topicId": null,
       "topicName": null,
       "sourcePage": null
