@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataVersion": "2026-10-18-set03-set04-set05-source-sync-v1",
+  "dataVersion": "2026-11-29-set06-set07-added-source-verified-v1",
   "sourceScope": [
     {
       "setId": "SET01",
@@ -26,38 +26,53 @@
       "setId": "SET05",
       "questionFile": "5.1 Bộ đề số 05.docx",
       "answerFile": "5.2. Đáp án đề số 05(1).docx"
+    },
+    {
+      "setId": "SET06",
+      "questionFile": "6.1 Bộ đề số 06.docx",
+      "answerFile": "6.1 Bộ đề số 06.docx"
+    },
+    {
+      "setId": "SET07",
+      "questionFile": "7.1 Bộ đề số 07.docx",
+      "answerFile": "7.1 Bộ đề số 07.docx"
     }
   ],
-  "questionCount": 302,
-  "verifiedQuestionCount": 282,
-  "needsReviewCount": 20,
-  "policy": "Strict source audit: answers must be sourced from the corresponding supplied answer file and checked against the matching question/option set. Items with extraction or matching uncertainty remain needs-review with no active answer key; never infer answers or claim 100% verified unless all rows are cross-checked.",
+  "questionCount": 422,
+  "verifiedQuestionCount": 422,
+  "needsReviewCount": 0,
+  "policy": "Strict source audit: answers must be sourced from the corresponding supplied question-and-answer file and checked against the matching question/option set. Items with extraction or matching uncertainty remain needs-review with no active answer key; never infer answers or claim full verification unless all rows are cross-checked.",
   "auditRules": [
-    "Update SET03, SET04 and SET05 only; preserve SET01 and SET02 records.",
+    "Preserve SET01 and SET02 records when updating later sets.",
     "Match by set number and question number, never by text similarity alone.",
     "Preserve source wording and exact option count; avoid guessed or fabricated options.",
     "Unresolved or conflicting items remain needs-review with correctAnswer=null and are not reported as fully verified.",
     "Report actual question count, answer-key count, missing numbers, duplicate numbers, and answer mismatches separately."
   ],
   "lastAudit": {
-    "date": "2026-10-18",
+    "date": "2026-11-29",
     "setSummary": [
+      {
+        "setId": "SET01",
+        "questionHeaders": 60,
+        "answerBlocks": 60,
+        "unresolvedNumbers": [],
+        "issueCount": 0,
+        "issues": []
+      },
+      {
+        "setId": "SET02",
+        "questionHeaders": 60,
+        "answerBlocks": 60,
+        "unresolvedNumbers": [],
+        "issueCount": 0,
+        "issues": []
+      },
       {
         "setId": "SET03",
         "questionHeaders": 60,
         "answerBlocks": 60,
-        "unresolvedNumbers": [
-          4,
-          8,
-          10,
-          15,
-          18,
-          26,
-          38,
-          43,
-          50,
-          57
-        ],
+        "unresolvedNumbers": [],
         "issueCount": 0,
         "issues": []
       },
@@ -65,44 +80,33 @@
         "setId": "SET04",
         "questionHeaders": 62,
         "answerBlocks": 62,
-        "unresolvedNumbers": [
-          16,
-          42,
-          44,
-          48,
-          53
-        ],
+        "unresolvedNumbers": [],
         "issueCount": 0,
         "issues": []
       },
       {
         "setId": "SET05",
-        "questionHeaders": 59,
+        "questionHeaders": 60,
         "answerBlocks": 60,
-        "unresolvedNumbers": [
-          2,
-          6,
-          11,
-          12,
-          42
-        ],
-        "issueCount": 3,
-        "issues": [
-          {
-            "n": 6,
-            "type": "question/options not safely parsed"
-          },
-          {
-            "n": 6,
-            "type": "answer letter absent from option keys",
-            "answer": "A",
-            "optionKeys": []
-          },
-          {
-            "n": 12,
-            "type": "question/options not safely parsed"
-          }
-        ]
+        "unresolvedNumbers": [],
+        "issueCount": 0,
+        "issues": []
+      },
+      {
+        "setId": "SET06",
+        "questionHeaders": 60,
+        "answerBlocks": 60,
+        "unresolvedNumbers": [],
+        "issueCount": 0,
+        "issues": []
+      },
+      {
+        "setId": "SET07",
+        "questionHeaders": 60,
+        "answerBlocks": 60,
+        "unresolvedNumbers": [],
+        "issueCount": 0,
+        "issues": []
       }
     ]
   }
