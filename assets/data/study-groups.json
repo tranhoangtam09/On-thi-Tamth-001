@@ -1,0 +1,5610 @@
+{
+  "schemaVersion": "1.0.0",
+  "sourceDataVersion": "2026-11-29-set06-set07-added-source-verified-v1",
+  "totalQuestions": 422,
+  "verifiedQuestionCount": 422,
+  "classificationMethod": "Rule-assisted semantic classification using question wording and verified correct-answer text. Every question assigned one primary group; secondary matches are retained where detectable. The final group is a transparent manual-review bucket, not an assertion that its questions share one legal subject.",
+  "groups": [
+    {
+      "id": "agency",
+      "name": "Đại lý, môi giới và phân phối",
+      "description": "Điều kiện, hoạt động, quyền nghĩa vụ, hoa hồng và giới hạn của đại lý/môi giới.",
+      "memoryTip": "Nhớ theo chuỗi: điều kiện làm đại lý → quyền, nghĩa vụ → giới hạn hoạt động → hoa hồng và chấm dứt.",
+      "keywords": [
+        "đại lý bảo hiểm",
+        "môi giới bảo hiểm",
+        "hoa hồng",
+        "chứng chỉ đại lý",
+        "phân phối"
+      ],
+      "questionIds": [
+        "SET01-Q041",
+        "SET01-Q042",
+        "SET01-Q043",
+        "SET01-Q044",
+        "SET01-Q050",
+        "SET01-Q053",
+        "SET01-Q057",
+        "SET02-Q027",
+        "SET02-Q043",
+        "SET03-Q011",
+        "SET03-Q025",
+        "SET03-Q027",
+        "SET03-Q032",
+        "SET03-Q037",
+        "SET03-Q044",
+        "SET03-Q045",
+        "SET03-Q050",
+        "SET03-Q051",
+        "SET03-Q052",
+        "SET03-Q053",
+        "SET03-Q054",
+        "SET03-Q055",
+        "SET03-Q056",
+        "SET03-Q057",
+        "SET03-Q058",
+        "SET03-Q059",
+        "SET03-Q060",
+        "SET04-Q008",
+        "SET04-Q036",
+        "SET04-Q044",
+        "SET04-Q046",
+        "SET04-Q047",
+        "SET04-Q052",
+        "SET05-Q011",
+        "SET05-Q020",
+        "SET05-Q026",
+        "SET05-Q031",
+        "SET05-Q039",
+        "SET05-Q040",
+        "SET06-Q008",
+        "SET06-Q009",
+        "SET06-Q018",
+        "SET06-Q060",
+        "SET07-Q037",
+        "SET07-Q047"
+      ]
+    },
+    {
+      "id": "contract",
+      "name": "Hợp đồng, giao kết và hiệu lực",
+      "description": "Giao kết, hiệu lực, sửa đổi, chuyển giao, chấm dứt và hậu quả pháp lý của hợp đồng.",
+      "memoryTip": "Gặp câu hợp đồng, lần lượt xác định: giao kết → hiệu lực → sửa đổi/chuyển giao → chấm dứt/hủy bỏ và hậu quả.",
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết",
+        "hiệu lực",
+        "vô hiệu",
+        "chấm dứt",
+        "đơn phương",
+        "chuyển giao",
+        "sửa đổi"
+      ],
+      "questionIds": [
+        "SET01-Q002",
+        "SET01-Q009",
+        "SET01-Q012",
+        "SET01-Q019",
+        "SET01-Q022",
+        "SET01-Q035",
+        "SET01-Q036",
+        "SET01-Q037",
+        "SET01-Q046",
+        "SET01-Q049",
+        "SET01-Q060",
+        "SET02-Q001",
+        "SET02-Q002",
+        "SET02-Q008",
+        "SET02-Q015",
+        "SET02-Q017",
+        "SET02-Q018",
+        "SET02-Q020",
+        "SET02-Q021",
+        "SET02-Q022",
+        "SET02-Q023",
+        "SET02-Q024",
+        "SET02-Q025",
+        "SET02-Q037",
+        "SET02-Q038",
+        "SET02-Q041",
+        "SET02-Q044",
+        "SET02-Q049",
+        "SET02-Q052",
+        "SET02-Q054",
+        "SET02-Q055",
+        "SET03-Q004",
+        "SET03-Q005",
+        "SET03-Q006",
+        "SET03-Q009",
+        "SET03-Q013",
+        "SET03-Q014",
+        "SET03-Q020",
+        "SET03-Q021",
+        "SET03-Q047",
+        "SET03-Q048",
+        "SET03-Q049",
+        "SET04-Q002",
+        "SET04-Q007",
+        "SET04-Q009",
+        "SET04-Q012",
+        "SET04-Q019",
+        "SET04-Q035",
+        "SET04-Q037",
+        "SET04-Q038",
+        "SET04-Q040",
+        "SET04-Q043",
+        "SET04-Q048",
+        "SET04-Q049",
+        "SET04-Q061",
+        "SET05-Q003",
+        "SET05-Q017",
+        "SET05-Q036",
+        "SET05-Q045",
+        "SET05-Q046",
+        "SET05-Q047",
+        "SET05-Q058",
+        "SET06-Q006",
+        "SET06-Q011",
+        "SET06-Q019",
+        "SET06-Q048",
+        "SET06-Q049",
+        "SET07-Q007",
+        "SET07-Q019",
+        "SET07-Q026",
+        "SET07-Q044",
+        "SET07-Q056"
+      ]
+    },
+    {
+      "id": "premium",
+      "name": "Phí bảo hiểm và thanh toán",
+      "description": "Căn cứ tính phí, đóng phí, gia hạn, nợ phí, hoàn phí và điều chỉnh phí.",
+      "memoryTip": "Phân biệt: căn cứ tính phí, thời hạn đóng phí, gia hạn, nợ phí, hoàn phí và điều chỉnh phí.",
+      "keywords": [
+        "phí bảo hiểm",
+        "đóng phí",
+        "hoàn phí",
+        "gia hạn",
+        "nợ phí",
+        "tính phí"
+      ],
+      "questionIds": [
+        "SET01-Q031",
+        "SET01-Q048",
+        "SET02-Q009",
+        "SET02-Q047",
+        "SET04-Q054",
+        "SET04-Q058",
+        "SET05-Q009",
+        "SET05-Q016",
+        "SET05-Q041"
+      ]
+    },
+    {
+      "id": "parties",
+      "name": "Chủ thể và quyền lợi được bảo hiểm",
+      "description": "Phân biệt các bên và quyền lợi có thể được bảo hiểm trong từng quan hệ.",
+      "memoryTip": "Gạch chân chủ thể trước khi chọn: bên mua, người được bảo hiểm, người thụ hưởng, doanh nghiệp, đại lý hay người thứ ba.",
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người được bảo hiểm",
+        "người thụ hưởng",
+        "người thứ ba",
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "questionIds": [
+        "SET01-Q006",
+        "SET01-Q007",
+        "SET01-Q008",
+        "SET01-Q015",
+        "SET01-Q027",
+        "SET01-Q028",
+        "SET01-Q045",
+        "SET01-Q052",
+        "SET01-Q056",
+        "SET01-Q058",
+        "SET02-Q010",
+        "SET02-Q011",
+        "SET02-Q019",
+        "SET02-Q026",
+        "SET02-Q032",
+        "SET02-Q034",
+        "SET02-Q050",
+        "SET02-Q053",
+        "SET02-Q058",
+        "SET03-Q003",
+        "SET03-Q015",
+        "SET03-Q038",
+        "SET03-Q043",
+        "SET03-Q046",
+        "SET04-Q006",
+        "SET04-Q020",
+        "SET04-Q024",
+        "SET04-Q032",
+        "SET04-Q033",
+        "SET04-Q034",
+        "SET04-Q045",
+        "SET04-Q056",
+        "SET04-Q059",
+        "SET05-Q006",
+        "SET05-Q013",
+        "SET05-Q022",
+        "SET05-Q038",
+        "SET05-Q049",
+        "SET05-Q060",
+        "SET06-Q014",
+        "SET06-Q015",
+        "SET06-Q024",
+        "SET06-Q026",
+        "SET06-Q030",
+        "SET06-Q039",
+        "SET06-Q040",
+        "SET06-Q042",
+        "SET07-Q008",
+        "SET07-Q022",
+        "SET07-Q025",
+        "SET07-Q028",
+        "SET07-Q039",
+        "SET07-Q041",
+        "SET07-Q057"
+      ]
+    },
+    {
+      "id": "claims",
+      "name": "Bồi thường, chi trả và giải quyết quyền lợi",
+      "description": "Điều kiện phát sinh trách nhiệm, hồ sơ, giám định, hình thức và mức chi trả.",
+      "memoryTip": "Tách 3 ý: sự kiện có thuộc phạm vi không, ai có quyền yêu cầu, và số tiền/hình thức chi trả nào được áp dụng.",
+      "keywords": [
+        "bồi thường",
+        "chi trả",
+        "quyền lợi bảo hiểm",
+        "hồ sơ",
+        "giám định",
+        "mức bồi thường"
+      ],
+      "questionIds": [
+        "SET01-Q014",
+        "SET01-Q017",
+        "SET01-Q023",
+        "SET01-Q040",
+        "SET01-Q051",
+        "SET02-Q005",
+        "SET02-Q006",
+        "SET02-Q028",
+        "SET02-Q029",
+        "SET02-Q046",
+        "SET02-Q060",
+        "SET03-Q017",
+        "SET03-Q030",
+        "SET04-Q010",
+        "SET04-Q018",
+        "SET04-Q025",
+        "SET04-Q029",
+        "SET04-Q041",
+        "SET04-Q051",
+        "SET05-Q007",
+        "SET05-Q028",
+        "SET05-Q032",
+        "SET05-Q042",
+        "SET05-Q043",
+        "SET05-Q050",
+        "SET05-Q055",
+        "SET06-Q003",
+        "SET06-Q004",
+        "SET06-Q005",
+        "SET06-Q013",
+        "SET06-Q059",
+        "SET07-Q003",
+        "SET07-Q010",
+        "SET07-Q015",
+        "SET07-Q035",
+        "SET07-Q059",
+        "SET07-Q060"
+      ]
+    },
+    {
+      "id": "exclusions",
+      "name": "Rủi ro, sự kiện bảo hiểm và loại trừ",
+      "description": "Sự kiện/rủi ro được bảo hiểm, phạm vi bảo hiểm và các trường hợp loại trừ.",
+      "memoryTip": "Nhận diện từ phủ định và ngoại lệ: không thuộc phạm vi, không chịu trách nhiệm, từ chối chi trả, trừ trường hợp.",
+      "keywords": [
+        "loại trừ",
+        "sự kiện bảo hiểm",
+        "rủi ro",
+        "tổn thất",
+        "phạm vi bảo hiểm",
+        "không chịu trách nhiệm"
+      ],
+      "questionIds": [
+        "SET01-Q004",
+        "SET01-Q030",
+        "SET02-Q003",
+        "SET02-Q004",
+        "SET02-Q033",
+        "SET03-Q012",
+        "SET03-Q034",
+        "SET03-Q036",
+        "SET04-Q014",
+        "SET04-Q055",
+        "SET04-Q060",
+        "SET05-Q012",
+        "SET05-Q019",
+        "SET05-Q048",
+        "SET05-Q059",
+        "SET06-Q022",
+        "SET06-Q023",
+        "SET06-Q027",
+        "SET06-Q033",
+        "SET06-Q035",
+        "SET06-Q036",
+        "SET07-Q001",
+        "SET07-Q002",
+        "SET07-Q006",
+        "SET07-Q009",
+        "SET07-Q012",
+        "SET07-Q013",
+        "SET07-Q014",
+        "SET07-Q030",
+        "SET07-Q032",
+        "SET07-Q038",
+        "SET07-Q048",
+        "SET07-Q050"
+      ]
+    },
+    {
+      "id": "time",
+      "name": "Thời hạn, thời điểm và thời gian chờ",
+      "description": "Các mốc ngày/tháng/năm, thời gian chờ, thời hiệu và thời hạn giải quyết.",
+      "memoryTip": "Với câu có con số thời gian, xác định mốc bắt đầu, mốc kết thúc, đơn vị ngày/tháng/năm và trường hợp ngoại lệ.",
+      "keywords": [
+        "thời hạn",
+        "thời điểm",
+        "thời gian chờ",
+        "thời hiệu",
+        "ngày",
+        "tháng",
+        "năm"
+      ],
+      "questionIds": [
+        "SET01-Q011",
+        "SET01-Q033",
+        "SET01-Q047",
+        "SET01-Q054",
+        "SET01-Q055",
+        "SET02-Q051",
+        "SET02-Q056",
+        "SET03-Q001",
+        "SET03-Q018",
+        "SET04-Q013",
+        "SET04-Q017",
+        "SET04-Q028",
+        "SET05-Q005",
+        "SET05-Q021",
+        "SET06-Q025",
+        "SET06-Q043",
+        "SET07-Q055"
+      ]
+    },
+    {
+      "id": "health",
+      "name": "Bảo hiểm con người, sức khỏe và tai nạn",
+      "description": "Bệnh tật, bệnh có sẵn, tai nạn, thương tật, tử vong và chi phí y tế.",
+      "memoryTip": "Gom theo quyền lợi: ốm đau/bệnh có sẵn, tai nạn, thương tật, tử vong, viện phí và thời gian chờ.",
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "bảo hiểm con người",
+        "tai nạn",
+        "bệnh có sẵn",
+        "thương tật",
+        "tử vong",
+        "chi phí y tế"
+      ],
+      "questionIds": [
+        "SET01-Q020",
+        "SET01-Q024",
+        "SET01-Q026",
+        "SET01-Q032",
+        "SET01-Q039",
+        "SET02-Q013",
+        "SET02-Q016",
+        "SET02-Q035",
+        "SET02-Q036",
+        "SET02-Q040",
+        "SET03-Q022",
+        "SET03-Q029",
+        "SET03-Q033",
+        "SET03-Q040",
+        "SET04-Q016",
+        "SET04-Q027",
+        "SET05-Q004",
+        "SET05-Q010",
+        "SET05-Q015",
+        "SET05-Q025",
+        "SET05-Q029",
+        "SET05-Q030",
+        "SET05-Q034",
+        "SET05-Q051",
+        "SET06-Q037",
+        "SET07-Q034",
+        "SET07-Q040",
+        "SET07-Q042"
+      ]
+    },
+    {
+      "id": "property",
+      "name": "Bảo hiểm tài sản, xe cơ giới và cháy nổ",
+      "description": "Đối tượng tài sản, xe, cháy nổ, hàng hóa, máy móc và gián đoạn kinh doanh.",
+      "memoryTip": "Nhớ 4 điểm: tài sản/đối tượng, giá trị và số tiền bảo hiểm, rủi ro được bảo hiểm, căn cứ xác định tổn thất.",
+      "keywords": [
+        "bảo hiểm tài sản",
+        "xe cơ giới",
+        "cháy nổ",
+        "hàng hóa",
+        "máy móc",
+        "gián đoạn kinh doanh"
+      ],
+      "questionIds": [
+        "SET01-Q018",
+        "SET01-Q021",
+        "SET01-Q038",
+        "SET01-Q059",
+        "SET02-Q014",
+        "SET02-Q030",
+        "SET02-Q048",
+        "SET02-Q059",
+        "SET03-Q008",
+        "SET03-Q026",
+        "SET03-Q028",
+        "SET03-Q035",
+        "SET04-Q011",
+        "SET04-Q021",
+        "SET04-Q022",
+        "SET04-Q023",
+        "SET04-Q062",
+        "SET05-Q008",
+        "SET05-Q018",
+        "SET05-Q023",
+        "SET05-Q056",
+        "SET05-Q057",
+        "SET06-Q007",
+        "SET06-Q021",
+        "SET06-Q028",
+        "SET06-Q029",
+        "SET06-Q031",
+        "SET06-Q032",
+        "SET06-Q034",
+        "SET06-Q038",
+        "SET07-Q004",
+        "SET07-Q005",
+        "SET07-Q011",
+        "SET07-Q016",
+        "SET07-Q017",
+        "SET07-Q018",
+        "SET07-Q020",
+        "SET07-Q021",
+        "SET07-Q024",
+        "SET07-Q027",
+        "SET07-Q029",
+        "SET07-Q031",
+        "SET07-Q036",
+        "SET07-Q046",
+        "SET07-Q049",
+        "SET07-Q058"
+      ]
+    },
+    {
+      "id": "risk",
+      "name": "Nhận diện và quản trị rủi ro",
+      "description": "Phân loại rủi ro và lựa chọn biện pháp xử lý rủi ro.",
+      "memoryTip": "Phân biệt né tránh, phòng ngừa/giảm thiểu, chuyển giao và chấp nhận rủi ro; chú ý rủi ro thuần túy và đầu cơ.",
+      "keywords": [
+        "quản lý rủi ro",
+        "né tránh",
+        "giảm thiểu",
+        "rủi ro thuần túy",
+        "rủi ro đầu cơ",
+        "tích tụ rủi ro"
+      ],
+      "questionIds": [
+        "SET03-Q010",
+        "SET03-Q019",
+        "SET03-Q031",
+        "SET04-Q003",
+        "SET05-Q033",
+        "SET07-Q052"
+      ]
+    },
+    {
+      "id": "enterprise",
+      "name": "Doanh nghiệp bảo hiểm, vốn và dự phòng",
+      "description": "Điều kiện hoạt động, vốn, khả năng thanh toán, dự phòng, quỹ và tái bảo hiểm.",
+      "memoryTip": "Nhóm câu quản trị doanh nghiệp: điều kiện hoạt động, vốn, khả năng thanh toán, dự phòng nghiệp vụ, quỹ và tái bảo hiểm.",
+      "keywords": [
+        "vốn điều lệ",
+        "khả năng thanh toán",
+        "dự phòng nghiệp vụ",
+        "quỹ dự trữ",
+        "tái bảo hiểm",
+        "giấy phép"
+      ],
+      "questionIds": [
+        "SET01-Q016",
+        "SET02-Q045",
+        "SET02-Q057",
+        "SET03-Q023",
+        "SET03-Q024",
+        "SET04-Q001",
+        "SET04-Q015",
+        "SET05-Q002",
+        "SET05-Q024",
+        "SET05-Q053",
+        "SET06-Q020",
+        "SET07-Q033",
+        "SET07-Q043",
+        "SET07-Q045"
+      ]
+    },
+    {
+      "id": "principles",
+      "name": "Nguyên tắc và quy định chung",
+      "description": "Nguyên tắc pháp lý, quyền nghĩa vụ chung, bảo mật và quy định của Luật Kinh doanh bảo hiểm.",
+      "memoryTip": "Đọc kỹ động từ pháp lý và từ khóa tuyệt đối: phải, được, không được, có quyền, có nghĩa vụ, trừ khi có thỏa thuận khác.",
+      "keywords": [
+        "nguyên tắc",
+        "quyền",
+        "nghĩa vụ",
+        "bảo mật thông tin",
+        "Luật Kinh doanh bảo hiểm",
+        "bảo hiểm bắt buộc"
+      ],
+      "questionIds": [
+        "SET01-Q001",
+        "SET01-Q003",
+        "SET01-Q005",
+        "SET01-Q010",
+        "SET01-Q025",
+        "SET01-Q029",
+        "SET02-Q007",
+        "SET02-Q012",
+        "SET02-Q042",
+        "SET03-Q007",
+        "SET03-Q016",
+        "SET04-Q030",
+        "SET04-Q031",
+        "SET04-Q053",
+        "SET04-Q057",
+        "SET05-Q001",
+        "SET05-Q014",
+        "SET05-Q027",
+        "SET05-Q035",
+        "SET06-Q001",
+        "SET06-Q010",
+        "SET06-Q012",
+        "SET06-Q016",
+        "SET06-Q017",
+        "SET06-Q041",
+        "SET06-Q044",
+        "SET06-Q045",
+        "SET06-Q046",
+        "SET06-Q047",
+        "SET06-Q051",
+        "SET06-Q052",
+        "SET06-Q053",
+        "SET06-Q054",
+        "SET06-Q055",
+        "SET06-Q056",
+        "SET06-Q057",
+        "SET07-Q023",
+        "SET07-Q051",
+        "SET07-Q053"
+      ]
+    },
+    {
+      "id": "concepts",
+      "name": "Khái niệm, định nghĩa và nghiệp vụ đặc thù",
+      "description": "Định nghĩa, thuật ngữ, đồng bảo hiểm, bảo hiểm vi mô và nghiệp vụ chuyên biệt.",
+      "memoryTip": "Tìm từ định nghĩa trong câu hỏi; đối chiếu từng thành phần của định nghĩa với đáp án, tránh chọn theo một từ giống nhau.",
+      "keywords": [
+        "khái niệm",
+        "định nghĩa",
+        "thuật ngữ",
+        "đồng bảo hiểm",
+        "bảo hiểm vi mô",
+        "dịch vụ phụ trợ"
+      ],
+      "questionIds": [
+        "SET01-Q013",
+        "SET02-Q031",
+        "SET04-Q005",
+        "SET04-Q026",
+        "SET04-Q039",
+        "SET05-Q044",
+        "SET05-Q054",
+        "SET07-Q054"
+      ]
+    },
+    {
+      "id": "review",
+      "name": "Tình huống tổng hợp – cần đọc kỹ ngữ cảnh",
+      "description": "Các câu chưa đủ dấu hiệu từ khóa để xếp chắc chắn vào một nhóm chuyên biệt; vẫn giữ nguyên câu hỏi và đáp án gốc.",
+      "memoryTip": "Đọc toàn bộ tình huống, xác định chủ thể – đối tượng – sự kiện – điều kiện – yêu cầu câu hỏi. Không suy đoán chỉ từ một từ khóa.",
+      "keywords": [
+        "tình huống",
+        "đọc kỹ ngữ cảnh",
+        "xác định chủ thể",
+        "điều kiện",
+        "yêu cầu câu hỏi"
+      ],
+      "questionIds": [
+        "SET01-Q034",
+        "SET02-Q039",
+        "SET03-Q002",
+        "SET03-Q039",
+        "SET03-Q041",
+        "SET03-Q042",
+        "SET04-Q004",
+        "SET04-Q042",
+        "SET04-Q050",
+        "SET05-Q037",
+        "SET05-Q052",
+        "SET06-Q002",
+        "SET06-Q050",
+        "SET06-Q058"
+      ]
+    }
+  ],
+  "questionInsights": {
+    "SET01-Q001": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "contract"
+      ],
+      "keywords": [
+        "quyền",
+        "nghĩa vụ",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q002": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "exclusions",
+        "principles",
+        "concepts",
+        "claims"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q003": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q004": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "contract",
+        "claims",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "tổn thất",
+        "không chịu trách nhiệm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q005": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "quyền",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q006": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q007": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "health",
+        "contract",
+        "claims",
+        "concepts"
+      ],
+      "keywords": [
+        "người được bảo hiểm",
+        "người thụ hưởng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q008": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "health",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q009": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts",
+        "parties"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q010": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "agency"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q011": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "health",
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "thời gian chờ",
+        "năm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q012": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q013": {
+      "groupId": "concepts",
+      "relatedGroups": [
+        "concepts"
+      ],
+      "keywords": [
+        "đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q014": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET01-Q015": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "claims",
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q016": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise",
+        "health",
+        "principles"
+      ],
+      "keywords": [
+        "dự phòng nghiệp vụ",
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q017": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health",
+        "parties"
+      ],
+      "keywords": [
+        "chi trả",
+        "quyền lợi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q018": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions",
+        "parties",
+        "claims"
+      ],
+      "keywords": [
+        "xe cơ giới",
+        "hàng hóa"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q019": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "premium",
+        "parties",
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt",
+        "đơn phương"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q020": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "claims",
+        "principles",
+        "parties"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn",
+        "chi phí y tế"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q021": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q022": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "parties",
+        "claims",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q023": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q024": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "principles"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q025": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "contract",
+        "health",
+        "concepts"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "quyền",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q026": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "principles",
+        "parties"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "bệnh có sẵn"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q027": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người được bảo hiểm",
+        "người thụ hưởng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q028": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q029": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q030": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property",
+        "contract",
+        "parties",
+        "concepts"
+      ],
+      "keywords": [
+        "sự kiện bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q031": {
+      "groupId": "premium",
+      "relatedGroups": [
+        "premium",
+        "concepts"
+      ],
+      "keywords": [
+        "phí bảo hiểm",
+        "tính phí"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q032": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q033": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time"
+      ],
+      "keywords": [
+        "thời điểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q034": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q035": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q036": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "property",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q037": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "property",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q038": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q039": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "enterprise",
+        "principles"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q040": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health"
+      ],
+      "keywords": [
+        "bồi thường",
+        "mức bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q041": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q042": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q043": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "parties"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q044": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q045": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "health",
+        "contract",
+        "exclusions",
+        "concepts"
+      ],
+      "keywords": [
+        "người được bảo hiểm",
+        "người thứ ba"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q046": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "premium",
+        "parties"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q047": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "contract",
+        "concepts",
+        "parties"
+      ],
+      "keywords": [
+        "thời hạn",
+        "ngày"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET01-Q048": {
+      "groupId": "premium",
+      "relatedGroups": [
+        "premium",
+        "parties",
+        "exclusions"
+      ],
+      "keywords": [
+        "phí bảo hiểm",
+        "tính phí"
+      ],
+      "answerPattern": "Đáp án dạng quyền/nghĩa vụ/điều kiện"
+    },
+    "SET01-Q049": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "parties"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết",
+        "đơn phương"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q050": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q051": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET01-Q052": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q053": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "contract",
+        "property",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q054": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "claims",
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "thời hạn",
+        "ngày"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET01-Q055": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "thời hạn",
+        "ngày",
+        "năm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q056": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "concepts",
+        "premium"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng quyền/nghĩa vụ/điều kiện"
+    },
+    "SET01-Q057": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "môi giới bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q058": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q059": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET01-Q060": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q001": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "property",
+        "principles",
+        "concepts",
+        "parties"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q002": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q003": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "loại trừ",
+        "sự kiện bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET02-Q004": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions"
+      ],
+      "keywords": [
+        "loại trừ"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q005": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q006": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q007": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "nghĩa vụ",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q008": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q009": {
+      "groupId": "premium",
+      "relatedGroups": [
+        "premium",
+        "claims",
+        "parties",
+        "exclusions"
+      ],
+      "keywords": [
+        "phí bảo hiểm",
+        "đóng phí",
+        "gia hạn"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET02-Q010": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q011": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q012": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "quyền",
+        "nghĩa vụ",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q013": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "time",
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "bệnh có sẵn"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET02-Q014": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q015": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "vô hiệu"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q016": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "parties",
+        "claims",
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn",
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q017": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết",
+        "vô hiệu"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q018": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "vô hiệu"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q019": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET02-Q020": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q021": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "parties",
+        "time",
+        "concepts",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt",
+        "đơn phương"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q022": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "concepts",
+        "health",
+        "parties",
+        "time",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt",
+        "đơn phương"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q023": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q024": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "hiệu lực",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q025": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q026": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "time",
+        "claims",
+        "exclusions",
+        "principles"
+      ],
+      "keywords": [
+        "người được bảo hiểm",
+        "người thụ hưởng"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET02-Q027": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "contract",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q028": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health"
+      ],
+      "keywords": [
+        "bồi thường",
+        "mức bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q029": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions",
+        "principles"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q030": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q031": {
+      "groupId": "concepts",
+      "relatedGroups": [
+        "concepts",
+        "contract",
+        "parties",
+        "health"
+      ],
+      "keywords": [
+        "đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q032": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q033": {
+      "groupId": "exclusions",
+      "relatedGroups": [],
+      "keywords": [
+        "sự kiện bảo hiểm",
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q034": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "health",
+        "contract",
+        "principles",
+        "concepts",
+        "claims"
+      ],
+      "keywords": [
+        "người được bảo hiểm",
+        "người thụ hưởng",
+        "người thứ ba"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q035": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "claims",
+        "exclusions",
+        "time"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn",
+        "thương tật",
+        "tử vong"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET02-Q036": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "contract",
+        "parties",
+        "concepts",
+        "claims"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn",
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q037": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "health",
+        "concepts",
+        "parties"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q038": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "health",
+        "concepts",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q039": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q040": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q041": {
+      "groupId": "contract",
+      "relatedGroups": [],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q042": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q043": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "môi giới bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q044": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "concepts",
+        "parties",
+        "property"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q045": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise"
+      ],
+      "keywords": [
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q046": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q047": {
+      "groupId": "premium",
+      "relatedGroups": [],
+      "keywords": [
+        "phí bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q048": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q049": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "hiệu lực"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q050": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người thụ hưởng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q051": {
+      "groupId": "time",
+      "relatedGroups": [],
+      "keywords": [
+        "năm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q052": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "premium",
+        "parties",
+        "time"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q053": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q054": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "parties"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q055": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "exclusions",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q056": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "thời điểm",
+        "thời hiệu",
+        "năm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q057": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise"
+      ],
+      "keywords": [
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q058": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET02-Q059": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions",
+        "parties",
+        "claims"
+      ],
+      "keywords": [
+        "xe cơ giới",
+        "hàng hóa"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET02-Q060": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q001": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "claims",
+        "property"
+      ],
+      "keywords": [
+        "thời hạn",
+        "ngày"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET03-Q002": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q003": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "time"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q004": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "parties",
+        "time",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết",
+        "vô hiệu"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET03-Q005": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "hiệu lực",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q006": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "property",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q007": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "property"
+      ],
+      "keywords": [
+        "bảo hiểm bắt buộc"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET03-Q008": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "premium",
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q009": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "claims",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q010": {
+      "groupId": "risk",
+      "relatedGroups": [],
+      "keywords": [
+        "rủi ro đầu cơ"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q011": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "contract",
+        "property",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q012": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q013": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "parties",
+        "principles"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q014": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "principles",
+        "time",
+        "property"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q015": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET03-Q016": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q017": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q018": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "parties",
+        "claims"
+      ],
+      "keywords": [
+        "ngày"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q019": {
+      "groupId": "risk",
+      "relatedGroups": [],
+      "keywords": [
+        "né tránh"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q020": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q021": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "parties",
+        "time",
+        "concepts",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt",
+        "đơn phương"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q022": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "enterprise",
+        "principles"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q023": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise",
+        "principles"
+      ],
+      "keywords": [
+        "vốn điều lệ"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q024": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise",
+        "health"
+      ],
+      "keywords": [
+        "vốn điều lệ",
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q025": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q026": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "contract",
+        "premium",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q027": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q028": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "claims",
+        "health",
+        "principles"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q029": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "time",
+        "parties"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn",
+        "thương tật",
+        "tử vong"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET03-Q030": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "principles",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường",
+        "mức bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q031": {
+      "groupId": "risk",
+      "relatedGroups": [
+        "risk",
+        "concepts"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q032": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q033": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "principles"
+      ],
+      "keywords": [
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q034": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "principles"
+      ],
+      "keywords": [
+        "loại trừ"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q035": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "principles"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q036": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q037": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q038": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "health",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q039": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q040": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q041": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q042": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q043": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "health"
+      ],
+      "keywords": [
+        "người được bảo hiểm",
+        "người thụ hưởng",
+        "người thứ ba"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q044": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q045": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q046": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q047": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q048": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "vô hiệu"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q049": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q050": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "time"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "chứng chỉ đại lý"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q051": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q052": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q053": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q054": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET03-Q055": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q056": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q057": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles",
+        "premium"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q058": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET03-Q059": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án dạng quyền/nghĩa vụ/điều kiện"
+    },
+    "SET03-Q060": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q001": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise",
+        "principles"
+      ],
+      "keywords": [
+        "vốn điều lệ",
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q002": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "claims",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q003": {
+      "groupId": "risk",
+      "relatedGroups": [],
+      "keywords": [
+        "né tránh"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q004": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q005": {
+      "groupId": "concepts",
+      "relatedGroups": [
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm vi mô"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q006": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q007": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "parties",
+        "exclusions",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q008": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET04-Q009": {
+      "groupId": "contract",
+      "relatedGroups": [],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q010": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions",
+        "time",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường",
+        "giám định"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q011": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q012": {
+      "groupId": "contract",
+      "relatedGroups": [],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q013": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "thời hạn",
+        "năm"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET04-Q014": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "time",
+        "property"
+      ],
+      "keywords": [
+        "rủi ro",
+        "phạm vi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q015": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise"
+      ],
+      "keywords": [
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q016": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "parties",
+        "claims"
+      ],
+      "keywords": [
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q017": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "health"
+      ],
+      "keywords": [
+        "thời gian chờ",
+        "ngày",
+        "năm"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET04-Q018": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET04-Q019": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "hiệu lực",
+        "chấm dứt"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q020": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q021": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "parties",
+        "exclusions",
+        "time"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q022": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q023": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "claims"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q024": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q025": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q026": {
+      "groupId": "concepts",
+      "relatedGroups": [
+        "concepts"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q027": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q028": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "thời hạn",
+        "ngày"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q029": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "principles",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường",
+        "mức bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q030": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "quyền",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q031": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "nghĩa vụ",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q032": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q033": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q034": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q035": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "parties",
+        "exclusions",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng quyền/nghĩa vụ/điều kiện"
+    },
+    "SET04-Q036": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "time",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "chứng chỉ đại lý"
+      ],
+      "answerPattern": "Đáp án dạng quyền/nghĩa vụ/điều kiện"
+    },
+    "SET04-Q037": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "premium",
+        "parties",
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chấm dứt",
+        "đơn phương"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q038": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "claims",
+        "health",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q039": {
+      "groupId": "concepts",
+      "relatedGroups": [
+        "concepts"
+      ],
+      "keywords": [
+        "khái niệm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q040": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "exclusions",
+        "claims",
+        "time"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q041": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "property",
+        "principles",
+        "time"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q042": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q043": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q044": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "parties",
+        "premium",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "môi giới bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q045": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q046": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "contract",
+        "health",
+        "concepts"
+      ],
+      "keywords": [
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q047": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "time"
+      ],
+      "keywords": [
+        "môi giới bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q048": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "property",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q049": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "vô hiệu"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q050": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q051": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q052": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q053": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "claims",
+        "property"
+      ],
+      "keywords": [
+        "bảo hiểm bắt buộc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q054": {
+      "groupId": "premium",
+      "relatedGroups": [
+        "premium",
+        "property",
+        "time",
+        "principles"
+      ],
+      "keywords": [
+        "phí bảo hiểm"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET04-Q055": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q056": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q057": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm",
+        "bảo hiểm bắt buộc"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET04-Q058": {
+      "groupId": "premium",
+      "relatedGroups": [
+        "premium",
+        "contract",
+        "parties",
+        "claims",
+        "concepts"
+      ],
+      "keywords": [
+        "phí bảo hiểm",
+        "đóng phí",
+        "gia hạn"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q059": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q060": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET04-Q061": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "claims",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET04-Q062": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions",
+        "principles",
+        "time"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET05-Q001": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "nguyên tắc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q002": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise",
+        "principles"
+      ],
+      "keywords": [
+        "vốn điều lệ"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q003": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts",
+        "time"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q004": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "claims"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "chi phí y tế"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q005": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "claims",
+        "property"
+      ],
+      "keywords": [
+        "thời hạn"
+      ],
+      "answerPattern": "Đáp án dạng quyền/nghĩa vụ/điều kiện"
+    },
+    "SET05-Q006": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET05-Q007": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q008": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "concepts"
+      ],
+      "keywords": [
+        "gián đoạn kinh doanh"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q009": {
+      "groupId": "premium",
+      "relatedGroups": [
+        "premium",
+        "parties"
+      ],
+      "keywords": [
+        "phí bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q010": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "claims"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q011": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET05-Q012": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions"
+      ],
+      "keywords": [
+        "loại trừ"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q013": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "quyền lợi có thể được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET05-Q014": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q015": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "parties",
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn",
+        "tử vong"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q016": {
+      "groupId": "premium",
+      "relatedGroups": [
+        "premium",
+        "claims",
+        "parties",
+        "exclusions"
+      ],
+      "keywords": [
+        "phí bảo hiểm",
+        "đóng phí",
+        "gia hạn"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET05-Q017": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "time",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q018": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "contract",
+        "parties",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q019": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "contract",
+        "claims",
+        "property",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "tổn thất",
+        "phạm vi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q020": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q021": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "thời hạn"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET05-Q022": {
+      "groupId": "parties",
+      "relatedGroups": [],
+      "keywords": [
+        "người thứ ba"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q023": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "claims",
+        "exclusions"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q024": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise",
+        "premium",
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q025": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "claims"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q026": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q027": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "time"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q028": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health",
+        "contract",
+        "parties",
+        "concepts"
+      ],
+      "keywords": [
+        "quyền lợi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q029": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q030": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "parties"
+      ],
+      "keywords": [
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q031": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q032": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "parties",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q033": {
+      "groupId": "risk",
+      "relatedGroups": [
+        "risk"
+      ],
+      "keywords": [
+        "quản lý rủi ro"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q034": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "claims",
+        "contract",
+        "parties",
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q035": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "enterprise"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q036": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q037": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q038": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q039": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q040": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q041": {
+      "groupId": "premium",
+      "relatedGroups": [
+        "premium",
+        "property",
+        "claims"
+      ],
+      "keywords": [
+        "phí bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q042": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q043": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "property",
+        "parties",
+        "exclusions",
+        "time"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q044": {
+      "groupId": "concepts",
+      "relatedGroups": [
+        "concepts"
+      ],
+      "keywords": [
+        "khái niệm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q045": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "claims",
+        "principles",
+        "parties",
+        "exclusions"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "giao kết"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q046": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "parties",
+        "principles"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q047": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "premium"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "vô hiệu"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q048": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions"
+      ],
+      "keywords": [
+        "sự kiện bảo hiểm",
+        "rủi ro",
+        "tổn thất",
+        "phạm vi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q049": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles",
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q050": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q051": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "contract",
+        "parties",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q052": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET05-Q053": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise"
+      ],
+      "keywords": [
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q054": {
+      "groupId": "concepts",
+      "relatedGroups": [
+        "concepts"
+      ],
+      "keywords": [
+        "dịch vụ phụ trợ"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q055": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions"
+      ],
+      "keywords": [
+        "bồi thường",
+        "giám định"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q056": {
+      "groupId": "property",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q057": {
+      "groupId": "property",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q058": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q059": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "sự kiện bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET05-Q060": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người được bảo hiểm",
+        "người thụ hưởng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q001": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "nguyên tắc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q002": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q003": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health"
+      ],
+      "keywords": [
+        "chi trả",
+        "quyền lợi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q004": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health",
+        "contract",
+        "parties",
+        "concepts"
+      ],
+      "keywords": [
+        "quyền lợi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET06-Q005": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health",
+        "parties"
+      ],
+      "keywords": [
+        "chi trả",
+        "quyền lợi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q006": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q007": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "enterprise"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q008": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q009": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "time",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "chứng chỉ đại lý"
+      ],
+      "answerPattern": "Đáp án dạng quyền/nghĩa vụ/điều kiện"
+    },
+    "SET06-Q010": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q011": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "claims",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET06-Q012": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q013": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "contract",
+        "exclusions",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q014": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "property",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q015": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "claims",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "người được bảo hiểm",
+        "người thứ ba"
+      ],
+      "answerPattern": "Đáp án dạng quyền/nghĩa vụ/điều kiện"
+    },
+    "SET06-Q016": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "property",
+        "parties"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "quyền",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q017": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm",
+        "bảo hiểm bắt buộc"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q018": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q019": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm",
+        "chuyển giao"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q020": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q021": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q022": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET06-Q023": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET06-Q024": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q025": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "thời hạn"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q026": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q027": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "phạm vi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q028": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q029": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "claims",
+        "exclusions"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q030": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "claims",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET06-Q031": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q032": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q033": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q034": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "concepts"
+      ],
+      "keywords": [
+        "gián đoạn kinh doanh"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q035": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "claims",
+        "property"
+      ],
+      "keywords": [
+        "tổn thất",
+        "phạm vi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET06-Q036": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q037": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "contract",
+        "parties",
+        "claims",
+        "property",
+        "concepts"
+      ],
+      "keywords": [
+        "tai nạn",
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q038": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "parties",
+        "exclusions"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q039": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "claims",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q040": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "claims",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET06-Q041": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q042": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người thứ ba"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q043": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "principles"
+      ],
+      "keywords": [
+        "năm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q044": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q045": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm",
+        "bảo hiểm bắt buộc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q046": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "bảo hiểm bắt buộc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q047": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q048": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q049": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q050": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q051": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "nghĩa vụ",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q052": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "claims"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q053": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "quyền"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q054": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "quyền"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q055": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "contract",
+        "time",
+        "property",
+        "concepts"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "quyền"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q056": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "nguyên tắc",
+        "quyền",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q057": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "nguyên tắc"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET06-Q058": {
+      "groupId": "review",
+      "relatedGroups": [],
+      "keywords": [],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET06-Q059": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions",
+        "principles"
+      ],
+      "keywords": [
+        "chi trả"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET06-Q060": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q001": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "enterprise"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất",
+        "phạm vi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q002": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q003": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường",
+        "mức bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q004": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "parties"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q005": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q006": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "enterprise",
+        "concepts",
+        "time"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q007": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "claims",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q008": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q009": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất",
+        "không chịu trách nhiệm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q010": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q011": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q012": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q013": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "rủi ro",
+        "phạm vi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q014": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property",
+        "concepts",
+        "enterprise"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q015": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "contract",
+        "time",
+        "property",
+        "concepts"
+      ],
+      "keywords": [
+        "bồi thường",
+        "chi trả"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q016": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "risk"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q017": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions",
+        "claims",
+        "time",
+        "enterprise"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q018": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "parties",
+        "claims"
+      ],
+      "keywords": [
+        "xe cơ giới"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q019": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q020": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "gián đoạn kinh doanh"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q021": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q022": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "người thứ ba"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q023": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q024": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "contract",
+        "parties",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q025": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "property"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q026": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "concepts",
+        "property",
+        "parties",
+        "claims",
+        "principles"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q027": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q028": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "property",
+        "principles"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q029": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "bảo hiểm tài sản"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q030": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "loại trừ",
+        "rủi ro"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q031": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [
+        "máy móc"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q032": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "enterprise"
+      ],
+      "keywords": [
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q033": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "tái bảo hiểm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q034": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "claims",
+        "parties"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn",
+        "thương tật"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q035": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q036": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "exclusions",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q037": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q038": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "rủi ro",
+        "tổn thất",
+        "phạm vi bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q039": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "property"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q040": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "contract",
+        "claims",
+        "concepts",
+        "time"
+      ],
+      "keywords": [
+        "chi phí y tế"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET07-Q041": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "principles"
+      ],
+      "keywords": [
+        "bên mua bảo hiểm",
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q042": {
+      "groupId": "health",
+      "relatedGroups": [
+        "health",
+        "time",
+        "parties"
+      ],
+      "keywords": [
+        "bảo hiểm sức khỏe",
+        "tai nạn",
+        "thương tật",
+        "tử vong"
+      ],
+      "answerPattern": "Đáp án có số liệu/mốc thời gian"
+    },
+    "SET07-Q043": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise"
+      ],
+      "keywords": [
+        "quỹ dự trữ"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q044": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "premium",
+        "parties",
+        "exclusions",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q045": {
+      "groupId": "enterprise",
+      "relatedGroups": [
+        "enterprise"
+      ],
+      "keywords": [
+        "vốn điều lệ"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q046": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q047": {
+      "groupId": "agency",
+      "relatedGroups": [
+        "agency",
+        "principles"
+      ],
+      "keywords": [
+        "đại lý bảo hiểm",
+        "hoa hồng"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q048": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions"
+      ],
+      "keywords": [
+        "tổn thất"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q049": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property"
+      ],
+      "keywords": [],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q050": {
+      "groupId": "exclusions",
+      "relatedGroups": [
+        "exclusions",
+        "principles"
+      ],
+      "keywords": [
+        "tổn thất",
+        "không chịu trách nhiệm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q051": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles"
+      ],
+      "keywords": [
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q052": {
+      "groupId": "risk",
+      "relatedGroups": [
+        "risk"
+      ],
+      "keywords": [
+        "rủi ro thuần túy"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q053": {
+      "groupId": "principles",
+      "relatedGroups": [
+        "principles",
+        "contract"
+      ],
+      "keywords": [
+        "quyền",
+        "nghĩa vụ",
+        "Luật Kinh doanh bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q054": {
+      "groupId": "concepts",
+      "relatedGroups": [
+        "concepts"
+      ],
+      "keywords": [
+        "thuật ngữ"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q055": {
+      "groupId": "time",
+      "relatedGroups": [
+        "time",
+        "claims",
+        "contract",
+        "health",
+        "concepts"
+      ],
+      "keywords": [
+        "thời hạn",
+        "thời gian chờ",
+        "ngày",
+        "năm"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q056": {
+      "groupId": "contract",
+      "relatedGroups": [
+        "contract",
+        "principles",
+        "concepts"
+      ],
+      "keywords": [
+        "hợp đồng bảo hiểm"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    },
+    "SET07-Q057": {
+      "groupId": "parties",
+      "relatedGroups": [
+        "parties",
+        "claims",
+        "exclusions",
+        "property"
+      ],
+      "keywords": [
+        "người được bảo hiểm"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q058": {
+      "groupId": "property",
+      "relatedGroups": [
+        "property",
+        "concepts"
+      ],
+      "keywords": [
+        "gián đoạn kinh doanh"
+      ],
+      "answerPattern": "Đáp án dạng Có/Không hoặc Đúng/Sai"
+    },
+    "SET07-Q059": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "enterprise",
+        "concepts"
+      ],
+      "keywords": [
+        "bồi thường"
+      ],
+      "answerPattern": "Đáp án tổng hợp nhiều nhận định"
+    },
+    "SET07-Q060": {
+      "groupId": "claims",
+      "relatedGroups": [
+        "claims",
+        "health"
+      ],
+      "keywords": [
+        "bồi thường",
+        "mức bồi thường"
+      ],
+      "answerPattern": "Đáp án diễn giải"
+    }
+  }
+}
