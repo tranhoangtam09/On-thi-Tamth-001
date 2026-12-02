@@ -15,3 +15,5 @@
 .topic-number-card em{font-size:12px;font-style:normal;color:var(--blue);margin-top:auto}
 .topic-number-card:hover{border-color:#9bc5e8;box-shadow:0 8px 22px #153b6212}
 @media(max-width:700px){.topic-feature{align-items:flex-start;flex-direction:column}.topic-subgrid{grid-template-columns:1fr}}
+
+.topic-description{display:block;max-width:720px;color:var(--muted);font-size:12px;line-height:1.45}
