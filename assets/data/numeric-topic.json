@@ -1,0 +1,87 @@
+{
+  "schemaVersion": "1.0.0",
+  "topicId": "numeric-answers",
+  "title": "Chủ đề 1: Ngày, Tỷ lệ, Số tiền",
+  "description": "Tập hợp câu hỏi có đáp án đúng chứa số liệu về thời hạn, tỷ lệ phần trăm hoặc số tiền cụ thể. Mỗi nhóm giữ nguyên đáp án gốc từ questions.json.",
+  "sourceDataVersion": "2026-11-29-set06-set07-added-source-verified-v1",
+  "classificationBasis": "Phân loại dựa trên nội dung phương án đúng đã xác minh: đơn vị thời gian (ngày/tháng/năm/giờ/tuần), tỷ lệ phần trăm (%, hoặc số thập phân 0.7 trong đáp án gốc), và số tiền có đơn vị triệu/tỷ/đồng. Một câu có thể xuất hiện ở nhiều nhóm nếu đáp án chứa nhiều loại số liệu.",
+  "groups": [
+    {
+      "id": "days",
+      "name": "Ngày, tháng, năm",
+      "description": "Thời hạn, thời hiệu và thời gian chờ có con số cụ thể.",
+      "questionIds": [
+        "SET01-Q047",
+        "SET01-Q054",
+        "SET02-Q013",
+        "SET02-Q026",
+        "SET03-Q001",
+        "SET03-Q029",
+        "SET04-Q013",
+        "SET04-Q017",
+        "SET04-Q054",
+        "SET04-Q062",
+        "SET07-Q042"
+      ]
+    },
+    {
+      "id": "percent",
+      "name": "Tỷ lệ phần trăm",
+      "description": "Tỷ lệ chi trả, hoa hồng, mức trách nhiệm, điều chỉnh phí và các tỷ lệ khác.",
+      "questionIds": [
+        "SET01-Q017",
+        "SET01-Q040",
+        "SET01-Q053",
+        "SET02-Q028",
+        "SET02-Q036",
+        "SET02-Q057",
+        "SET03-Q008",
+        "SET03-Q011",
+        "SET03-Q018",
+        "SET03-Q025",
+        "SET03-Q026",
+        "SET03-Q027",
+        "SET03-Q030",
+        "SET03-Q032",
+        "SET03-Q037",
+        "SET04-Q001",
+        "SET04-Q012",
+        "SET04-Q016",
+        "SET04-Q020",
+        "SET04-Q021",
+        "SET04-Q027",
+        "SET04-Q029",
+        "SET04-Q046",
+        "SET04-Q054",
+        "SET04-Q060",
+        "SET05-Q041",
+        "SET05-Q043",
+        "SET06-Q005",
+        "SET07-Q033",
+        "SET07-Q060"
+      ],
+      "note": "SET02-Q028 có đáp án nguồn ghi 0.7 (dạng thập phân); giữ nguyên nội dung gốc, không tự đổi thành 70%."
+    },
+    {
+      "id": "money",
+      "name": "Số tiền",
+      "description": "Vốn điều lệ, giới hạn trách nhiệm, số tiền bảo hiểm và số tiền bồi thường.",
+      "questionIds": [
+        "SET01-Q039",
+        "SET02-Q035",
+        "SET03-Q007",
+        "SET03-Q009",
+        "SET03-Q022",
+        "SET03-Q023",
+        "SET03-Q024",
+        "SET04-Q002",
+        "SET04-Q018",
+        "SET04-Q025",
+        "SET04-Q040",
+        "SET05-Q042",
+        "SET07-Q040",
+        "SET07-Q045"
+      ]
+    }
+  ]
+}
