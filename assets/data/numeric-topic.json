@@ -3,7 +3,7 @@
   "topicId": "numeric-answers",
   "title": "Chủ đề 1: Ngày, Tỷ lệ, Số tiền",
   "description": "Tập hợp câu hỏi có đáp án đúng chứa số liệu về thời hạn, tỷ lệ phần trăm hoặc số tiền cụ thể. Mỗi nhóm giữ nguyên đáp án gốc từ questions.json.",
-  "sourceDataVersion": "2026-11-29-set06-set07-added-source-verified-v1",
+  "sourceDataVersion": "2026-12-08-set08-added-source-verified-v1",
   "classificationBasis": "Phân loại dựa trên nội dung phương án đúng đã xác minh: đơn vị thời gian (ngày/tháng/năm/giờ/tuần), tỷ lệ phần trăm (%, hoặc số thập phân 0.7 trong đáp án gốc), và số tiền có đơn vị triệu/tỷ/đồng. Một câu có thể xuất hiện ở nhiều nhóm nếu đáp án chứa nhiều loại số liệu.",
   "groups": [
     {
@@ -21,7 +21,8 @@
         "SET04-Q017",
         "SET04-Q054",
         "SET04-Q062",
-        "SET07-Q042"
+        "SET07-Q042",
+        "SET08-Q055"
       ]
     },
     {
@@ -58,7 +59,9 @@
         "SET05-Q043",
         "SET06-Q005",
         "SET07-Q033",
-        "SET07-Q060"
+        "SET07-Q060",
+        "SET08-Q036",
+        "SET08-Q045"
       ],
       "note": "SET02-Q028 có đáp án nguồn ghi 0.7 (dạng thập phân); giữ nguyên nội dung gốc, không tự đổi thành 70%."
     },
