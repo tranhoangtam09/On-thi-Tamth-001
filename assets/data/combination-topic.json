@@ -4,7 +4,7 @@
   "title": "Chủ đề 2: Đáp án - câu trả lời tổ hợp",
   "description": "Tập hợp câu hỏi có ít nhất một phương án trả lời dạng tổ hợp (A và B, A và C, B và C, A-B-C hoặc cách diễn đạt tương đương như “Tất cả các câu trên”), trong khi đáp án đúng của câu là một phương án đơn lẻ. Giữ nguyên nội dung câu hỏi, phương án và đáp án gốc.",
   "classificationBasis": "Theo yêu cầu thống kê: phương án lựa chọn có nội dung kết hợp nhiều nhận định hoặc tất cả các đáp án/câu trên; phương án được đánh dấu đúng trong ngân hàng questions.json không phải là phương án tổ hợp. Không suy luận hay thay đổi đáp án đúng.",
-  "questionCount": 41,
+  "questionCount": 49,
   "questionIds": [
     "SET01-Q009",
     "SET01-Q020",
@@ -46,6 +46,15 @@
     "SET07-Q007",
     "SET07-Q024",
     "SET07-Q034",
-    "SET05-Q055"
-  ]
+    "SET05-Q055",
+    "SET08-Q031",
+    "SET08-Q035",
+    "SET08-Q040",
+    "SET08-Q042",
+    "SET08-Q048",
+    "SET08-Q053",
+    "SET08-Q058",
+    "SET08-Q059"
+  ],
+  "sourceDataVersion": "2026-12-08-set08-added-source-verified-v1"
 }
