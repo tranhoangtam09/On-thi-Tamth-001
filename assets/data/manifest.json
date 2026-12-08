@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "dataVersion": "2026-11-29-set06-set07-added-source-verified-v1",
+  "dataVersion": "2026-12-08-set08-added-source-verified-v1",
   "sourceScope": [
     {
       "setId": "SET01",
@@ -36,10 +36,15 @@
       "setId": "SET07",
       "questionFile": "7.1 Bộ đề số 07.docx",
       "answerFile": "7.1 Bộ đề số 07.docx"
+    },
+    {
+      "setId": "SET08",
+      "questionFile": "8.1 Bộ đề và đáp án đề số 8.docx",
+      "answerFile": "8.1 Bộ đề và đáp án đề số 8.docx"
     }
   ],
-  "questionCount": 422,
-  "verifiedQuestionCount": 422,
+  "questionCount": 482,
+  "verifiedQuestionCount": 482,
   "needsReviewCount": 0,
   "policy": "Strict source audit: answers must be sourced from the corresponding supplied question-and-answer file and checked against the matching question/option set. Items with extraction or matching uncertainty remain needs-review with no active answer key; never infer answers or claim full verification unless all rows are cross-checked.",
   "auditRules": [
@@ -50,7 +55,7 @@
     "Report actual question count, answer-key count, missing numbers, duplicate numbers, and answer mismatches separately."
   ],
   "lastAudit": {
-    "date": "2026-11-29",
+    "date": "2026-12-08",
     "setSummary": [
       {
         "setId": "SET01",
@@ -102,6 +107,14 @@
       },
       {
         "setId": "SET07",
+        "questionHeaders": 60,
+        "answerBlocks": 60,
+        "unresolvedNumbers": [],
+        "issueCount": 0,
+        "issues": []
+      },
+      {
+        "setId": "SET08",
         "questionHeaders": 60,
         "answerBlocks": 60,
         "unresolvedNumbers": [],
