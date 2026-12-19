@@ -16,3 +16,6 @@ Workflow kiểm tra mã nguồn nằm tại `.github/workflows/static.yml`. Work
 
 ## Kiểm tra
 `node tests/validation.js` kiểm tra cấu trúc JSON cơ bản, không thay thế việc đối chiếu dữ liệu gốc hoặc kiểm thử trình duyệt.
+
+## Quản lý User
+Xem hướng dẫn triển khai Supabase tại `SUPABASE_SETUP.md`. Cần hoàn tất cấu hình Supabase trước khi đăng nhập được.
