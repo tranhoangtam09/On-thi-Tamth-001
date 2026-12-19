@@ -61,6 +61,7 @@ begin
     return jsonb_build_object('ok',false,'reason','account_locked');
   end if;
 
+  perform pg_advisory_xact_lock(hashtext(u::text)::bigint);
   select * into s from public.vbi_device_sessions where user_id=u for update;
   if found and s.session_token <> p_session_token and s.last_seen > now() - interval '90 seconds' then
     insert into public.vbi_login_history(user_id,email,event,device_label)
@@ -122,6 +123,12 @@ revoke all on public.vbi_device_sessions from anon, authenticated;
 revoke insert, update, delete on public.vbi_profiles from anon, authenticated;
 revoke insert, update, delete on public.vbi_login_history from anon, authenticated;
 grant select on public.vbi_profiles, public.vbi_login_history to authenticated;
+grant execute on function public.vbi_claim_device_session(uuid,text) to authenticated;
+grant execute on function public.vbi_touch_device_session(uuid) to authenticated;
+grant execute on function public.vbi_release_device_session(uuid) to authenticated;
+revoke all on function public.vbi_claim_device_session(uuid,text) from public, anon;
+revoke all on function public.vbi_touch_device_session(uuid) from public, anon;
+revoke all on function public.vbi_release_device_session(uuid) from public, anon;
 grant execute on function public.vbi_claim_device_session(uuid,text) to authenticated;
 grant execute on function public.vbi_touch_device_session(uuid) to authenticated;
 grant execute on function public.vbi_release_device_session(uuid) to authenticated;
