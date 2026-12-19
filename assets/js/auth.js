@@ -36,8 +36,8 @@
     }catch(e){document.getElementById("vbiAdminMsg").textContent=e.message}
   }
   async function requireLogin(){
-    if(!cfg.url||!cfg.anonKey||cfg.url.includes("YOUR_PROJECT")||cfg.anonKey.includes("YOUR_")){authScreen("Ứng dụng chưa được cấu hình Supabase. Admin cần hoàn tất bước cấu hình máy chủ.");return false}
-    if(!window.supabase?.createClient){authScreen("Không tải được thư viện đăng nhập. Kiểm tra kết nối mạng.");return false}
+    if(!cfg.url||!cfg.anonKey||cfg.url.includes("YOUR_PROJECT")||cfg.anonKey.includes("YOUR_")){authScreen("Ứng dụng chưa được cấu hình Supabase. Admin cần hoàn tất bước cấu hình máy chủ.");root().querySelectorAll("input,button").forEach(x=>x.disabled=true);return false}
+    if(!window.supabase?.createClient){authScreen("Không tải được thư viện đăng nhập. Kiểm tra kết nối mạng.");root().querySelectorAll("input,button").forEach(x=>x.disabled=true);return false}
     client=window.supabase.createClient(cfg.url,cfg.anonKey);
     const {data}=await client.auth.getSession();
     if(!data.session){authScreen();return await new Promise(resolve=>{const sub=client.auth.onAuthStateChange(async(event,session)=>{if(event==="SIGNED_IN"&&session){sub.data.subscription.unsubscribe();const token=sessionToken||(crypto.randomUUID());sessionToken=token;localStorage.setItem("vbi-device-session-token",token);const {data:c}=await client.rpc("vbi_claim_device_session",{p_session_token:token,p_device_label:deviceLabel()});if(c?.ok){await activate(session.user,c);resolve(true)}else{await client.auth.signOut();authScreen("Tài khoản đang hoạt động trên thiết bị khác hoặc đã bị khóa.");resolve(false)}}}).data.subscription;});}
