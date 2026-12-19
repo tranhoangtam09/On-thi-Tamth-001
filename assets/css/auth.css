@@ -1,0 +1,18 @@
+/* VBI NEW PRO account access */
+#vbiAuthRoot{position:relative;z-index:1000}
+.vbi-auth-screen{position:fixed;inset:0;z-index:9999;background:linear-gradient(135deg,#0d315c,#1769aa);display:flex;align-items:center;justify-content:center;padding:18px}
+.vbi-auth-card{width:min(100%,420px);background:#fff;border-radius:22px;padding:28px;box-shadow:0 24px 70px #061a3370}
+.vbi-auth-card h1{margin:0 0 6px;color:#103c72}.vbi-auth-card p{color:#708198;margin:0 0 20px}
+.vbi-auth-card label{display:block;font-size:13px;font-weight:700;margin:12px 0 5px}
+.vbi-auth-card input{width:100%;padding:13px;border:1px solid #dbe4ef;border-radius:10px;font:inherit}
+.vbi-auth-primary{width:100%;margin:18px 0 0;background:#1769aa;color:white;padding:13px}
+.vbi-auth-error{color:#b42318!important;background:#fff0ef;padding:10px;border-radius:9px;margin-top:12px!important}
+.vbi-accountbar{display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap;padding:8px 6%;background:#f4f8fc;border-bottom:1px solid #e3eaf2;font-size:13px}
+.vbi-accountbar button{margin:0}.vbi-admin-panel{position:fixed;inset:0;z-index:9000;background:#f5f8fc;overflow:auto;padding:22px}
+.vbi-admin-wrap{max-width:1000px;margin:0 auto;background:white;border:1px solid #e3eaf2;border-radius:18px;padding:22px}
+.vbi-admin-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.vbi-admin-form{display:grid;grid-template-columns:1fr 1fr 1fr auto;gap:8px;margin:18px 0}
+.vbi-admin-form input{min-width:0;padding:11px;border:1px solid #dbe4ef;border-radius:9px}
+.vbi-admin-table{width:100%;border-collapse:collapse;font-size:13px}.vbi-admin-table th,.vbi-admin-table td{padding:10px;border-bottom:1px solid #e3eaf2;text-align:left}
+.vbi-status-on{color:#16803d;font-weight:700}.vbi-status-off{color:#b42318;font-weight:700}
+@media(max-width:700px){.vbi-admin-form{grid-template-columns:1fr}.vbi-admin-panel{padding:8px}.vbi-admin-wrap{padding:14px}.vbi-admin-table{font-size:11px}.vbi-admin-table th,.vbi-admin-table td{padding:7px}}
