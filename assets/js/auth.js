@@ -1,13 +1,13 @@
 (function(){
   const cfg=window.VBI_SUPABASE_CONFIG||{};
-  let client=null, user=null, profile=null, heartbeat=null, sessionToken=localStorage.getItem("vbi-device-session-token");
+  let client=null, user=null, profile=null, heartbeat=null, loginResolve=null, sessionToken=localStorage.getItem("vbi-device-session-token");
   const deviceLabel=()=>/iPhone|iPad|iPod/i.test(navigator.userAgent)?"iPhone/iPad":/Android/i.test(navigator.userAgent)?"Android":/Mac/i.test(navigator.userAgent)?"Mac":"Máy tính";
   const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
   function root(){let r=document.getElementById("vbiAuthRoot");if(!r){r=document.createElement("div");r.id="vbiAuthRoot";document.body.prepend(r)}return r}
   function message(s){const e=document.getElementById("vbiAuthError");if(e)e.textContent=s}
   function authScreen(error=""){
     clearInterval(heartbeat);root().innerHTML='<div class="vbi-auth-screen"><form class="vbi-auth-card" id="vbiLoginForm"><h1>VBI NEW PRO</h1><p>Đăng nhập bằng tài khoản được Admin cấp.</p><label>Email / Tên đăng nhập</label><input id="vbiEmail" type="email" autocomplete="username" required placeholder="Nhập email tài khoản"><label>Mật khẩu</label><input id="vbiPassword" type="password" autocomplete="current-password" required placeholder="Nhập mật khẩu"><button class="vbi-auth-primary" type="submit">Đăng nhập</button><p id="vbiAuthError" class="vbi-auth-error">'+esc(error)+'</p><small>Chưa có tài khoản? Liên hệ Admin để được cấp.</small></form></div>';
-    document.getElementById("vbiLoginForm").onsubmit=async e=>{e.preventDefault();const btn=e.currentTarget.querySelector("button");btn.disabled=true;message("Đang xác thực...");const {error}=await client.auth.signInWithPassword({email:document.getElementById("vbiEmail").value.trim(),password:document.getElementById("vbiPassword").value});if(error){message("Đăng nhập không thành công. Kiểm tra email hoặc mật khẩu.");btn.disabled=false;return}message("Đang kiểm tra quyền truy cập và thiết bị...");};
+    document.getElementById("vbiLoginForm").onsubmit=async e=>{e.preventDefault();const btn=e.currentTarget.querySelector("button");btn.disabled=true;message("Đang xác thực...");const {data,error}=await client.auth.signInWithPassword({email:document.getElementById("vbiEmail").value.trim(),password:document.getElementById("vbiPassword").value});if(error){message("Đăng nhập không thành công. Kiểm tra email hoặc mật khẩu.");btn.disabled=false;return}message("Đang kiểm tra quyền truy cập và thiết bị...");const token=sessionToken||(crypto.randomUUID());sessionToken=token;localStorage.setItem("vbi-device-session-token",token);const {data:claim,error:claimError}=await client.rpc("vbi_claim_device_session",{p_session_token:token,p_device_label:deviceLabel()});if(claimError||!claim?.ok){await client.auth.signOut();message(claim?.reason==="another_device_active"?"Tài khoản đang đăng nhập trên thiết bị khác. Hãy đăng xuất thiết bị đó hoặc liên hệ Admin.":"Tài khoản đã bị khóa hoặc chưa được cấp quyền.");btn.disabled=false;return}await activate(data.user,claim);if(loginResolve){loginResolve(true);loginResolve=null;}};
   }
   async function activate(u,claim){
     user=u;const {data:p}=await client.from("vbi_profiles").select("user_id,email,display_name,role,is_active").eq("user_id",u.id).maybeSingle();
@@ -40,7 +40,7 @@
     if(!window.supabase?.createClient){authScreen("Không tải được thư viện đăng nhập. Kiểm tra kết nối mạng.");root().querySelectorAll("input,button").forEach(x=>x.disabled=true);return false}
     client=window.supabase.createClient(cfg.url,cfg.anonKey);
     const {data}=await client.auth.getSession();
-    if(!data.session){authScreen();return await new Promise(resolve=>{const sub=client.auth.onAuthStateChange(async(event,session)=>{if(event==="SIGNED_IN"&&session){sub.data.subscription.unsubscribe();const token=sessionToken||(crypto.randomUUID());sessionToken=token;localStorage.setItem("vbi-device-session-token",token);const {data:c}=await client.rpc("vbi_claim_device_session",{p_session_token:token,p_device_label:deviceLabel()});if(c?.ok){await activate(session.user,c);resolve(true)}else{await client.auth.signOut();authScreen("Tài khoản đang hoạt động trên thiết bị khác hoặc đã bị khóa.");resolve(false)}}}).data.subscription;});}
+    if(!data.session){authScreen();return await new Promise(resolve=>{loginResolve=resolve;});}
     const token=sessionToken||(crypto.randomUUID());sessionToken=token;localStorage.setItem("vbi-device-session-token",token);
     const {data:claim,error}=await client.rpc("vbi_claim_device_session",{p_session_token:token,p_device_label:deviceLabel()});
     if(error||!claim?.ok){await client.auth.signOut();authScreen(claim?.reason==="another_device_active"?"Tài khoản đang đăng nhập trên thiết bị khác.":"Không thể xác nhận quyền truy cập.");return false}
