@@ -17,5 +17,3 @@
 @media(max-width:700px){.topic-feature{align-items:flex-start;flex-direction:column}.topic-subgrid{grid-template-columns:1fr}}
 
 .topic-description{display:block;max-width:720px;color:var(--muted);font-size:12px;line-height:1.45}
-
-@import url("auth.css");
