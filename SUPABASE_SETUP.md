@@ -11,7 +11,10 @@
 ## Bước 1 — Tạo Supabase project
 Tạo project tại https://supabase.com/ và mở SQL Editor. Chạy toàn bộ nội dung file `supabase/schema.sql`.
 
-## Bước 2 — Tạo Admin đầu tiên
+## Bước 2 — Tắt tự đăng ký công khai
+Trong Authentication → Settings (hoặc Sign In / Providers tùy giao diện), tắt tùy chọn cho phép người dùng tự đăng ký (Allow new users to sign up). User chỉ được tạo qua Edge Function quản trị.
+
+## Bước 3 — Tạo Admin đầu tiên
 1. Vào Authentication → Users → Add user.
 2. Tạo user bằng email Admin và mật khẩu mạnh.
 3. Chạy SQL (thay email bằng email thực tế):
@@ -22,7 +25,7 @@ set role = 'admin'
 where email = 'admin@example.com';
 ```
 
-## Bước 3 — Cấu hình website
+## Bước 4 — Cấu hình website
 Trong Project Settings → API, lấy Project URL và anon/public key.
 Điền vào `assets/js/supabase-config.js`:
 - `url`: Project URL.
@@ -30,7 +33,7 @@ Trong Project Settings → API, lấy Project URL và anon/public key.
 
 Không bao giờ đưa `service_role` key vào website hoặc GitHub.
 
-## Bước 4 — Deploy Edge Function
+## Bước 5 — Deploy Edge Function
 Deploy function có tên `vbi-user-admin` từ thư mục `supabase/functions/vbi-user-admin`.
 Có thể dùng Supabase CLI:
 
@@ -40,7 +43,7 @@ supabase functions deploy vbi-user-admin
 
 Function dùng các biến môi trường chuẩn của Supabase: `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `SUPABASE_SERVICE_ROLE_KEY`. Chỉ service chạy phía máy chủ được phép đọc service role key.
 
-## Bước 5 — Kiểm tra
+## Bước 6 — Kiểm tra
 - Đăng nhập Admin: thấy nút “Quản lý User”.
 - Tạo User bằng email và mật khẩu tối thiểu 8 ký tự.
 - User đăng nhập ở thiết bị A: được phép.
